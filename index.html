@@ -1,0 +1,1587 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GR Medical Abroad – Physician-Led Overseas MBBS &amp; PG Medical Education Counselling</title>
+  <meta name="description" content="Honest, doctor-led counselling for MBBS and PG abroad. Various counsellors and doctors counsel students in detail based on your choice of city. Transparent university selection, NMC/FMGE compliance, and visa support.">
+  <link rel="canonical" href="https://grmedicalabroad.com/">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GR Medical Abroad">
+  <meta property="og:title" content="GR Medical Abroad – Medical Education Without Borders">
+  <meta property="og:description" content="Physician-led counselling for MBBS and PG abroad. Transparent city-based and online guidance.">
+  <meta property="og:image" content="https://grmedicalabroad.com/logo.png">
+  <meta property="og:url" content="https://grmedicalabroad.com/">
+  <link rel="stylesheet" href="styles.css?v=3">
+  <script src="main.js?v=3" defer></script>
+  <!-- CRITICAL: University Slider CSS inlined to prevent caching issues on production -->
+  <style>
+    /* ===== UNIVERSITY LOOP SLIDER – production-safe inline CSS ===== */
+    .uni-marquee-section{padding:44px 0 36px;background:linear-gradient(180deg,#f8fafc 0%,#fff 100%);border-top:1px solid rgba(10,31,61,.07);border-bottom:1px solid rgba(10,31,61,.07);position:relative;overflow:hidden}
+    .uni-marquee-header{text-align:center;max-width:760px;margin:0 auto 28px}
+    .uni-marquee-header .section-pill{display:inline-block;font-size:.74rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:#0a1f3d;background:rgba(10,31,61,.06);padding:5px 14px;border-radius:999px;margin-bottom:10px}
+    .uni-marquee-title{font-size:1.85rem;font-weight:800;color:#0f172a;margin:0 0 8px;letter-spacing:-.02em}
+    .uni-marquee-subtitle{font-size:.95rem;color:#64748b;margin:0 auto;line-height:1.5}
+    .uni-marquee-track-wrap{position:relative;width:100%;overflow:hidden;padding:10px 0 16px;-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 6%,#000 94%,transparent 100%);mask-image:linear-gradient(to right,transparent 0%,#000 6%,#000 94%,transparent 100%)}
+    .uni-marquee-track{display:-webkit-box;display:-ms-flexbox;display:flex;-ms-flex-wrap:nowrap;flex-wrap:nowrap;-webkit-box-align:center;-ms-flex-align:center;align-items:center;gap:20px;width:-webkit-max-content;width:-moz-max-content;width:max-content;-webkit-animation:uniScroll 48s linear infinite;animation:uniScroll 48s linear infinite;will-change:transform}
+    .uni-marquee-track:hover{-webkit-animation-play-state:paused;animation-play-state:paused}
+    @-webkit-keyframes uniScroll{0%{-webkit-transform:translateX(0);transform:translateX(0)}100%{-webkit-transform:translateX(-50%);transform:translateX(-50%)}}
+    @keyframes uniScroll{0%{-webkit-transform:translateX(0);transform:translateX(0)}100%{-webkit-transform:translateX(-50%);transform:translateX(-50%)}}
+    .uni-logo-card{-webkit-box-sizing:border-box;box-sizing:border-box;display:-webkit-inline-box;display:-ms-inline-flexbox;display:inline-flex;-webkit-box-align:center;-ms-flex-align:center;align-items:center;gap:14px;padding:10px 18px 10px 12px;background:#fff;border:1.5px solid rgba(15,23,42,.10);border-radius:14px;-webkit-box-shadow:0 4px 14px rgba(15,23,42,.05);box-shadow:0 4px 14px rgba(15,23,42,.05);text-decoration:none!important;color:#0f172a!important;-webkit-transition:all .28s cubic-bezier(.34,1.56,.64,1);transition:all .28s cubic-bezier(.34,1.56,.64,1);white-space:nowrap;-ms-flex-negative:0;flex-shrink:0;cursor:pointer;min-width:0;outline:none}
+    .uni-logo-card:hover,.uni-logo-card:focus{-webkit-transform:translateY(-4px) scale(1.02);transform:translateY(-4px) scale(1.02);border-color:rgba(10,31,61,.3);-webkit-box-shadow:0 12px 28px rgba(10,31,61,.12);box-shadow:0 12px 28px rgba(10,31,61,.12);background:#fff;text-decoration:none!important;color:#0f172a!important}
+    .uni-emblem{width:44px!important;height:44px!important;min-width:44px;min-height:44px;border-radius:11px;display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-orient:vertical;-webkit-box-direction:normal;-ms-flex-direction:column;flex-direction:column;-webkit-box-align:center;-ms-flex-align:center;align-items:center;-webkit-box-pack:center;-ms-flex-pack:center;justify-content:center;color:#fff;-ms-flex-negative:0;flex-shrink:0;-webkit-box-shadow:0 4px 10px rgba(0,0,0,.15);box-shadow:0 4px 10px rgba(0,0,0,.15);position:relative;overflow:hidden}
+    .uni-emblem svg{width:20px!important;height:20px!important;max-width:20px!important;max-height:20px!important;fill:currentColor;display:block;-ms-flex-negative:0;flex-shrink:0}
+    .uni-code{font-size:.58rem;font-weight:800;letter-spacing:.5px;line-height:1;margin-top:1px;color:#f1f5f9}
+    .uni-info{display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-orient:vertical;-webkit-box-direction:normal;-ms-flex-direction:column;flex-direction:column;-webkit-box-pack:center;-ms-flex-pack:center;justify-content:center}
+    .uni-name-row{display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-align:center;-ms-flex-align:center;align-items:center;gap:6px}
+    .uni-name{font-weight:700;font-size:.92rem;color:#0f172a;letter-spacing:-.01em;-webkit-transition:color .2s ease;transition:color .2s ease}
+    .uni-logo-card:hover .uni-name{color:#0a1f3d}
+    .uni-link-icon{font-size:.85rem;font-weight:700;color:#b8860b;-webkit-transition:-webkit-transform .25s ease;transition:transform .25s ease;line-height:1}
+    .uni-logo-card:hover .uni-link-icon{-webkit-transform:translate(2px,-2px);transform:translate(2px,-2px);color:#0a1f3d}
+    .uni-meta{display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-align:center;-ms-flex-align:center;align-items:center;gap:6px;font-size:.74rem;color:#64748b;margin-top:2px}
+    .uni-flag{font-weight:600;color:#475569}
+    .uni-dot{color:#cbd5e1}
+    .uni-tag{color:#059669;font-weight:600;background:rgba(16,185,129,.08);padding:1px 6px;border-radius:4px}
+    @media(max-width:768px){.uni-marquee-section{padding:32px 0 24px}.uni-marquee-title{font-size:1.45rem}.uni-marquee-track{-webkit-animation-duration:36s;animation-duration:36s;gap:14px}.uni-logo-card{padding:8px 14px 8px 10px}}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalBusiness",
+    "name": "GR Medical Abroad",
+    "description": "Physician-led overseas MBBS and PG medical education counselling",
+    "url": "https://grmedicalabroad.com/",
+    "logo": "https://grmedicalabroad.com/logo.png",
+    "email": "grmedicalabroad@gmail.com",
+    "telephone": ["+918076012126", "+919710012126"],
+    "sameAs": [
+      "https://www.linkedin.com/in/grmedicalabroad/",
+      "https://www.facebook.com/grmedicalabroad",
+      "https://www.instagram.com/grmedicalabroad"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="top-bar">
+    <div class="wrap">
+      <div class="top-bar-left">
+        <span class="badge-tag">Physician-Led Guidance</span>
+        <span>• Direct Doctor Advice, Written Fee Breakdowns</span>
+      </div>
+      <div class="top-bar-right">
+        <a href="tel:+918076012126">📞 Call: +91 80760 12126</a>
+        <a href="tel:+919710012126">📞 +91 97100 12126</a>
+        <a href="https://wa.me/918076012126?text=Hello%20GR%20Medical%20Abroad%20Team%2C%20I%20am%20seeking%20guidance%20for%20MBBS%2FPG%20abroad." target="_blank" rel="noopener">💬 WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Site Header -->
+  <header class="site-header">
+    <div class="wrap nav-container">
+      <a class="brand-wrapper" href="index.html">
+        <img class="brand-logo-img" src="logo.png" alt="GR Medical Abroad Official Logo" width="44" height="44">
+        <div class="brand-text-block">
+          <span class="brand-name">GR MEDICAL ABROAD</span>
+          <span class="brand-subtitle">Physician-Led Medical Education</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="main-nav" aria-label="Main Navigation">
+        <div class="nav-item has-dropdown">
+          <button type="button" class="nav-link dropdown-toggle" aria-expanded="false" aria-haspopup="true">
+            Destinations
+            <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="nav-dropdown">
+            <a class="dropdown-link" href="mbbs-in-georgia.html">
+              <span class="dropdown-title">MBBS in Georgia</span>
+              <span class="dropdown-desc">European standard, 100% English medium</span>
+            </a>
+            <a class="dropdown-link" href="mbbs-in-russia.html">
+              <span class="dropdown-title">MBBS in Russia</span>
+              <span class="dropdown-desc">Top state universities &amp; clinical hospitals</span>
+            </a>
+            <a class="dropdown-link" href="mbbs-in-kazakhstan.html">
+              <span class="dropdown-title">MBBS in Kazakhstan</span>
+              <span class="dropdown-desc">5-year NMC compliant &amp; affordable</span>
+            </a>
+            <a class="dropdown-link" href="transfer-cases.html">
+              <span class="dropdown-title">MBBS Transfer Cases</span>
+              <span class="dropdown-desc">Safe credit &amp; university transfer guidance</span>
+            </a>
+            <a class="dropdown-link" href="index.html#calculator">
+              <span class="dropdown-title">Budget &amp; Eligibility Finder</span>
+              <span class="dropdown-desc">Calculate fees &amp; NEET requirements</span>
+            </a>
+            <a class="dropdown-link" href="index.html#destinations">
+              <span class="dropdown-title">All Destinations</span>
+              <span class="dropdown-desc">Uzbekistan, Philippines, Poland &amp; more</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="nav-item has-dropdown">
+          <button type="button" class="nav-link dropdown-toggle" aria-expanded="false" aria-haspopup="true">
+            For Doctors
+            <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="nav-dropdown">
+            <a class="dropdown-link" href="doctors-india.html">
+              <span class="dropdown-title">Courses &amp; CMEs in India</span>
+              <span class="dropdown-desc">ACLS, BLS, surgical workshops &amp; observerships</span>
+            </a>
+            <a class="dropdown-link" href="surgeons-davinci.html">
+              <span class="dropdown-title">da Vinci Robotic Surgery</span>
+              <span class="dropdown-desc">Simulator &amp; hands-on surgical training abroad</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <a class="nav-link" href="nmc-fmge-guide.html">NMC Guide</a>
+        </div>
+
+        <div class="nav-item">
+          <a class="nav-link" href="universities-partners.html">Partners</a>
+        </div>
+
+        <div class="nav-item has-dropdown">
+          <button type="button" class="nav-link dropdown-toggle" aria-expanded="false" aria-haspopup="true">
+            About
+            <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="nav-dropdown">
+            <a class="dropdown-link" href="index.html#about">
+              <span class="dropdown-title">Counsellors &amp; Doctors</span>
+              <span class="dropdown-desc">City-based &amp; online medical guidance</span>
+            </a>
+            <a class="dropdown-link" href="index.html#services">
+              <span class="dropdown-title">Our Practice &amp; Services</span>
+              <span class="dropdown-desc">Physician-led counselling without commissions</span>
+            </a>
+            <a class="dropdown-link" href="index.html#faq">
+              <span class="dropdown-title">Admissions FAQ</span>
+              <span class="dropdown-desc">Common questions answered honestly</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <a class="nav-link" href="contact.html">Contact</a>
+        </div>
+      </nav>
+
+      <!-- Nav CTA & Mobile Controls -->
+      <div class="nav-cta-group">
+        <a class="header-phone-link" href="tel:+918076012126">
+          <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.72 11.72 0 003.68.59 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.72 11.72 0 00.59 3.68 1 1 0 01-.24 1.02l-2.23 2.09z"/></svg>
+          <span>80760 12126</span>
+        </a>
+        <a class="btn btn-primary btn-sm header-cta-btn" href="#contact">Book Consultation</a>
+
+        <div class="mobile-header-actions">
+          <a class="mobile-icon-btn call" href="tel:+918076012126" aria-label="Direct Phone Call">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.72 11.72 0 003.68.59 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.72 11.72 0 00.59 3.68 1 1 0 01-.24 1.02l-2.23 2.09z"/></svg>
+          </a>
+          <a class="mobile-icon-btn whatsapp" href="https://wa.me/918076012126?text=Hello%20GR%20Medical%20Abroad%20Team%2C%20I%20need%20guidance%20for%20MBBS%20abroad." target="_blank" rel="noopener" aria-label="WhatsApp">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.301-.15-1.78-.878-2.056-.979-.276-.1-.477-.15-.678.15-.201.3-.778.979-.954 1.18-.176.2-.352.226-.653.076-.301-.15-1.272-.469-2.424-1.496-.895-.799-1.5-1.787-1.676-2.088-.176-.3-.019-.463.132-.613.136-.135.301-.351.452-.527.151-.176.201-.301.301-.502.101-.2.05-.376-.025-.527-.075-.15-.678-1.633-.929-2.236-.245-.588-.493-.508-.678-.518l-.578-.01c-.201 0-.527.076-.803.376s-1.054 1.03-1.054 2.512 1.079 2.914 1.23 3.115c.151.201 2.124 3.243 5.145 4.548.719.311 1.28.496 1.718.636.722.23 1.379.197 1.898.12.578-.087 1.78-.727 2.031-1.43.251-.703.251-1.305.176-1.43-.076-.125-.276-.201-.577-.351zM12.05 2C6.52 2 2.028 6.49 2.028 12.015c0 1.893.527 3.666 1.442 5.187L2 22.5l5.474-1.434c1.464.8 3.13 1.258 4.576 1.258 5.53 0 10.022-4.49 10.022-10.009C22.072 6.49 17.58 2 12.05 2zm0 18.232c-1.327 0-2.628-.35-3.766-1.012l-.27-.16-2.8 1.106 1.035-2.732-.176-.28A8.204 8.204 0 0 1 3.86 12.015c0-4.52 3.676-8.194 8.19-8.194 4.514 0 8.19 3.674 8.19 8.194 0 4.52-3.676 8.217-8.19 8.217z"/></svg>
+          </a>
+        </div>
+
+        <button class="mobile-toggle" id="mobileToggleBtn" aria-label="Open navigation menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div class="mobile-nav-drawer" id="mobileNavDrawer">
+      <div class="mobile-drawer-content">
+        <div class="mobile-nav-group">
+          <span class="mobile-group-title">Study MBBS Abroad</span>
+          <a class="mobile-nav-link" href="mbbs-in-georgia.html">
+            <span>MBBS in Georgia</span>
+            <small>EU standard</small>
+          </a>
+          <a class="mobile-nav-link" href="mbbs-in-russia.html">
+            <span>MBBS in Russia</span>
+            <small>Top state universities</small>
+          </a>
+          <a class="mobile-nav-link" href="mbbs-in-kazakhstan.html">
+            <span>MBBS in Kazakhstan</span>
+            <small>5-Yr NMC compliant</small>
+          </a>
+          <a class="mobile-nav-link" href="mbbs-in-uzbekistan.html">
+            <span>MBBS in Uzbekistan</span>
+            <small>Central Asia</small>
+          </a>
+          <a class="mobile-nav-link" href="mbbs-in-philippines.html">
+            <span>MBBS in Philippines</span>
+            <small>US-pattern curriculum</small>
+          </a>
+          <a class="mobile-nav-link" href="transfer-cases.html">
+            <span>MBBS Transfer Cases</span>
+            <small>Credit &amp; university transfer</small>
+          </a>
+          <a class="mobile-nav-link" href="index.html#calculator">
+            <span>Budget &amp; Eligibility Finder</span>
+            <small>Calculator</small>
+          </a>
+          <a class="mobile-nav-link" href="index.html#destinations">
+            <span>All Destinations &amp; Fees</span>
+          </a>
+        </div>
+
+        <div class="mobile-nav-group">
+          <span class="mobile-group-title">Doctors &amp; Surgeons</span>
+          <a class="mobile-nav-link" href="doctors-india.html">
+            <span>Courses &amp; CMEs in India</span>
+            <small>For Indian doctors</small>
+          </a>
+          <a class="mobile-nav-link" href="surgeons-davinci.html">
+            <span>da Vinci Robotic Surgery Training</span>
+            <small>Surgeons abroad</small>
+          </a>
+        </div>
+
+        <div class="mobile-nav-group">
+          <span class="mobile-group-title">Verification &amp; About</span>
+          <a class="mobile-nav-link" href="nmc-fmge-guide.html">
+            <span>NMC Rules &amp; FMGE Guide</span>
+          </a>
+          <a class="mobile-nav-link" href="universities-partners.html">
+            <span>Partner Universities</span>
+          </a>
+          <a class="mobile-nav-link" href="index.html#about">
+            <span>Counsellors &amp; Doctors</span>
+          </a>
+          <a class="mobile-nav-link" href="index.html#services">
+            <span>Our Services &amp; Fees</span>
+          </a>
+          <a class="mobile-nav-link" href="index.html#faq">
+            <span>Frequently Asked Questions</span>
+          </a>
+          <a class="mobile-nav-link" href="contact.html">
+            <span>Contact Us</span>
+          </a>
+        </div>
+
+        <div class="mobile-drawer-cta">
+          <a class="btn btn-primary btn-block" href="#contact">Book Free Counselling Session</a>
+          <a class="btn btn-outline-blue btn-block" href="tel:+918076012126">📞 Call: +91 80760 12126</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       1. HERO SECTION (MATCHING TEMP.JPG LAYOUT & AESTHETIC)
+       ========================================================================== -->
+  <section class="hero-temp">
+    <div class="wrap">
+      <div class="hero-temp-grid">
+        <div class="hero-temp-left">
+          <span class="section-pill">🩺 Physician-Led Overseas Medical Education</span>
+          <h1 class="hero-temp-title">Your Global Medical Journey <span class="text-blue">Starts Here</span></h1>
+          <p class="hero-temp-desc">GR Medical Abroad is your trusted doctor-led mentor in turning study abroad dreams into reality. We provide genuine physician guidance, NMC-compliant university shortlisting, transparent cost breakdowns, and end-to-end support — every step of the way.</p>
+          
+          <div class="hero-temp-actions">
+            <a class="btn btn-primary btn-lg" href="#contact">
+              <span>Book a Free Consultation</span>
+              <span>→</span>
+            </a>
+            <a class="btn btn-outline-blue btn-lg" href="#destinations">
+              <span>Explore Universities</span>
+            </a>
+          </div>
+
+          <div class="hero-stat-strip">
+            <div class="hero-stat-unit">
+              <div class="hero-stat-ico">🩺</div>
+              <div class="hero-stat-info">
+                <b>Doctor-Led</b>
+                <span>Counselling</span>
+              </div>
+            </div>
+            <div class="hero-stat-unit">
+              <div class="hero-stat-ico">📋</div>
+              <div class="hero-stat-info">
+                <b>Written Fee</b>
+                <span>Breakdowns</span>
+              </div>
+            </div>
+            <div class="hero-stat-unit">
+              <div class="hero-stat-ico">⚖️</div>
+              <div class="hero-stat-info">
+                <b>Case-by-Case</b>
+                <span>NMC Checks</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Right Visual -->
+        <div class="hero-temp-right">
+          <div class="hero-arch-frame">
+            <img src="assets/hero-student.jpg" alt="Medical student with stethoscope and books in front of university campus" width="440" height="520">
+          </div>
+
+          <div class="hero-float-tag">
+            <span>✨</span>
+            <span>Dream • Learn • Achieve</span>
+          </div>
+
+          <a class="hero-float-card" href="#destinations">
+            <div class="card-ico">🎓</div>
+            <div class="card-txt">
+              Your Dream Medical University Is Closer Than You Think
+            </div>
+            <span class="card-arr">→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       MEDICAL UNIVERSITY PARTNER LOGO LOOP SLIDER
+       ========================================================================== -->
+  <section class="uni-marquee-section" id="partner-universities-slider">
+    <div class="wrap">
+      <div class="uni-marquee-header">
+        <span class="section-pill">🏛️ ACCREDITED GLOBAL INSTITUTIONS</span>
+        <h3 class="uni-marquee-title">Top Medical Universities Abroad</h3>
+        <p class="uni-marquee-subtitle">Universities we evaluate with students. Recognition is verified case by case; always confirm on nmc.org.in and the university's own site.</p>
+      </div>
+    </div>
+    <div class="uni-marquee-track-wrap" aria-label="Partner Medical Universities Logo Loop Slider">
+      <div class="uni-marquee-track">
+        <a class="uni-logo-card" href="https://tsmu.edu/" target="_blank" rel="noopener" title="Visit Tbilisi State Medical University official website">
+          <div class="uni-emblem" style="background: linear-gradient(135deg, #0a1f3d, #1e3a8a);">
+            <svg viewBox="0 0 36 36" width="20" height="20" aria-hidden="true" style="width:20px;height:20px;max-width:20px;max-height:20px"><path d="M18 3L6 7v9c0 8 5.1 15.5 12 17 6.9-1.5 12-9 12-17V7l-12-4zm0 4.2c1.8 0 3.2 1.4 3.2 3.2 0 1.2-.7 2.3-1.7 2.8v1.3c1.7.4 3 1.9 3 3.7 0 .5-.1 1-.3 1.5l1.6 1.6-1.4 1.4-1.5-1.5c-.7.6-1.6 1-2.6 1-1.1 0-2.1-.4-2.8-1.1l-1.5 1.5-1.4-1.4 1.6-1.6c-.2-.5-.3-1-.3-1.5 0-1.8 1.3-3.3 3-3.7v-1.3c-1-.5-1.7-1.6-1.7-2.8 0-1.8 1.4-3.2 3.2-3.2zm0 13c.8 0 1.5-.7 1.5-1.5s-.7-1.5-1.5-1.5-1.5.7-1.5 1.5.7 1.5 1.5 1.5z"/></svg>
+            <span class="uni-code">TSMU</span>
+          </div>
+          <div class="uni-info">
+            <div class="uni-name-row">
+              <span class="uni-name">Tbilisi State Medical University</span>
+              <span class="uni-link-icon" aria-hidden="true">↗</span>
+            </div>
+            <div class="uni-meta">
+              <span class="uni-flag">🇬🇪 Georgia</span>
+              <span class="uni-dot">•</span>
+              <span class="uni-tag">State University • Tbilisi</span>
+            </div>
+          </div>
+        </a>
+        <a class="uni-logo-card" href="https://www.sechenov.ru/eng/" target="_blank" rel="noopener" title="Visit Sechenov University official website">
+          <div class="uni-emblem" style="background: linear-gradient(135deg, #881337, #be123c);">
+            <svg viewBox="0 0 36 36" width="20" height="20" aria-hidden="true" style="width:20px;height:20px;max-width:20px;max-height:20px"><path d="M18 3L6 7v9c0 8 5.1 15.5 12 17 6.9-1.5 12-9 12-17V7l-12-4zm0 4.2c1.8 0 3.2 1.4 3.2 3.2 0 1.2-.7 2.3-1.7 2.8v1.3c1.7.4 3 1.9 3 3.7 0 .5-.1 1-.3 1.5l1.6 1.6-1.4 1.4-1.5-1.5c-.7.6-1.6 1-2.6 1-1.1 0-2.1-.4-2.8-1.1l-1.5 1.5-1.4-1.4 1.6-1.6c-.2-.5-.3-1-.3-1.5 0-1.8 1.3-3.3 3-3.7v-1.3c-1-.5-1.7-1.6-1.7-2.8 0-1.8 1.4-3.2 3.2-3.2zm0 13c.8 0 1.5-.7 1.5-1.5s-.7-1.5-1.5-1.5-1.5.7-1.5 1.5.7 1.5 1.5 1.5z"/></svg>
+            <span class="uni-code">MSMU</span>
+          </div>
+          <div class="uni-info">
+            <div class="uni-name-row">
+              <span class="uni-name">Sechenov University</span>
+              <span class="uni-link-icon" aria-hidden="true">↗</span>
+            </div>
+            <div class="uni-meta">
+              <span class="uni-flag">🇷🇺 Russia</span>
+              <span class="uni-dot">•</span>
+              <span class="uni-tag">Est. 1758 • Moscow</span>
+            </div>
+          </div>
+        </a>
+        <a class="uni-logo-card" href="https://kaznmu.edu.kz/eng/" target="_blank" rel="noopener" title="Visit Kazakh National Medical University official website">
+          <div class="uni-emblem" style="background: linear-gradient(135deg, #0369a1, #0284c7);">
+            <svg viewBox="0 0 36 36" width="20" height="20" aria-hidden="true" style="width:20px;height:20px;max-width:20px;max-height:20px"><path d="M18 3L6 7v9c0 8 5.1 15.5 12 17 6.9-1.5 12-9 12-17V7l-12-4zm0 4.2c1.8 0 3.2 1.4 3.2 3.2 0 1.2-.7 2.3-1.7 2.8v1.3c1.7.4 3 1.9 3 3.7 0 .5-.1 1-.3 1.5l1.6 1.6-1.4 1.4-1.5-1.5c-.7.6-1.6 1-2.6 1-1.1 0-2.1-.4-2.8-1.1l-1.5 1.5-1.4-1.4 1.6-1.6c-.2-.5-.3-1-.3-1.5 0-1.8 1.3-3.3 3-3.7v-1.3c-1-.5-1.7-1.6-1.7-2.8 0-1.8 1.4-3.2 3.2-3.2zm0 13c.8 0 1.5-.7 1.5-1.5s-.7-1.5-1.5-1.5-1.5.7-1.5 1.5.7 1.5 1.5 1.5z"/></svg>
+            <span class="uni-code">KAZNMU</span>
+          </div>
+          <div class="uni-info">
+            <div class="uni-name-row">
+              <span class="uni-name">Kazakh National Medical University</span>
+              <span class="uni-link-icon" aria-hidden="true">↗</span>
+            </div>
+            <div class="uni-meta">
+              <span class="uni-flag">🇰🇿 Kazakhstan</span>
+              <span class="uni-dot">•</span>
+              <span class="uni-tag">State University • Almaty</span>
+            </div>
+          </div>
+        </a>
+        <a class="uni-logo-card" href="https://bsu.edu.ge/" target="_blank" rel="noopener" title="Visit Batumi Shota Rustaveli State University official website">
+          <div class="uni-emblem" style="background: linear-gradient(135deg, #1e40af, #3b82f6);">
+            <svg viewBox="0 0 36 36" width="20" height="20" aria-hidden="true" style="width:20px;height:20px;max-width:20px;max-height:20px"><path d="M18 3L6 7v9c0 8 5.1 15.5 12 17 6.9-1.5 12-9 12-17V7l-12-4zm0 4.2c1.8 0 3.2 1.4 3.2 3.2 0 1.2-.7 2.3-1.7 2.8v1.3c1.7.4 3 1.9 3 3.7 0 .5-.1 1-.3 1.5l1.6 1.6-1.4 1.4-1.5-1.5c-.7.6-1.6 1-2.6 1-1.1 0-2.1-.4-2.8-1.1l-1.5 1.5-1.4-1.4 1.6-1.6c-.2-.5-.3-1-.3-1.5 0-1.8 1.3-3.3 3-3.7v-1.3c-1-.5-1.7-1.6-1.7-2.8 0-1.8 1.4-3.2 3.2-3.2zm0 13c.8 0 1.5-.7 1.5-1.5s-.7-1.5-1.5-1.5-1.5.7-1.5 1.5.7 1.5 1.5 1.5z"/></svg>
+            <span class="uni-code">BSU</span>
+          </div>
+          <div class="uni-info">
+            <div class="uni-name-row">
+              <span class="uni-name">Batumi Shota Rustaveli State University</span>
+              <span class="uni-link-icon" aria-hidden="true">↗</span>
+            </div>
+            <div class="uni-meta">
+              <span class="uni-flag">🇬🇪 Georgia</span>
+              <span class="uni-dot">•</span>
+              <span class="uni-tag">State University • Batumi</span>
+            </div>
+          </div>
+        </a>
+        <a class="uni-logo-card" href="https://kpfu.ru/eng/" target="_blank" rel="noopener" title="Visit Kazan Federal University official website">
+          <div class="uni-emblem" style="background: linear-gradient(135deg, #065f46, #059669);">
+            <svg viewBox="0 0 36 36" width="20" height="20" aria-hidden="true" style="width:20px;height:20px;max-width:20px;max-height:20px"><path d="M18 3L6 7v9c0 8 5.1 15.5 12 17 6.9-1.5 12-9 12-17V7l-12-4zm0 4.2c1.8 0 3.2 1.4 3.2 3.2 0 1.2-.7 2.3-1.7 2.8v1.3c1.7.4 3 1.9 3 3.7 0 .5-.1 1-.3 1.5l1.6 1.6-1.4 1.4-1.5-1.5c-.7.6-1.6 1-2.6 1-1.1 0-2.1-.4-2.8-1.1l-1.5 1.5-1.4-1.4 1.6-1.6c-.2-.5-.3-1-.3-1.5 0-1.8 1.3-3.3 3-3.7v-1.3c-1-.5-1.7-1.6-1.7-2.8 0-1.8 1.4-3.2 3.2-3.2zm0 13c.8 0 1.5-.7 1.5-1.5s-.7-1.5-1.5-1.5-1.5.7-1.5 1.5.7 1.5 1.5 1.5z"/></svg>
+            <span class="uni-code">KFU</span>
+          </div>
+          <div class="uni-info">
+            <div class="uni-name-row">
+              <span class="uni-name">Kazan Federal University</span>
+              <span class="uni-link-icon" aria-hidden="true">↗</span>
+            </div>
+            <div class="uni-meta">
+              <span class="uni-flag">🇷🇺 Russia</span>
+              <span class="uni-dot">•</span>
+              <span class="uni-tag">Federal University • Kazan</span>
+            </div>
+          </div>
+        </a>
+        <a class="uni-logo-card" href="https://smu.edu.kz/en/" target="_blank" rel="noopener" title="Visit Semey State Medical University official website">
+          <div class="uni-emblem" style="background: linear-gradient(135deg, #0f172a, #334155);">
+            <svg viewBox="0 0 36 36" width="20" height="20" aria-hidden="true" style="width:20px;height:20px;max-width:20px;max-height:20px"><path d="M18 3L6 7v9c0 8 5.1 15.5 12 17 6.9-1.5 12-9 12-17V7l-12-4zm0 4.2c1.8 0 3.2 1.4 3.2 3.2 0 1.2-.7 2.3-1.7 2.8v1.3c1.7.4 3 1.9 3 3.7 0 .5-.1 1-.3 1.5l1.6 1.6-1.4 1.4-1.5-1.5c-.7.6-1.6 1-2.6 1-1.1 0-2.1-.4-2.8-1.1l-1.5 1.5-1.4-1.4 1.6-1.6c-.2-.5-.3-1-.3-1.5 0-1.8 1.3-3.3 3-3.7v-1.3c-1-.5-1.7-1.6-1.7-2.8 0-1.8 1.4-3.2 3.2-3.2zm0 13c.8 0 1.5-.7 1.5-1.5s-.7-1.5-1.5-1.5-1.5.7-1.5 1.5.7 1.5 1.5 1.5z"/></svg>
+            <span class="uni-code">SMU</span>
+          </div>
+          <div class="uni-info">
+            <div class="uni-name-row">
+              <span class="uni-name">Semey State Medical University</span>
+              <span class="uni-link-icon" aria-hidden="true">↗</span>
+            </div>
+            <div class="uni-meta">
+              <span class="uni-flag">🇰🇿 Kazakhstan</span>
+              <span class="uni-dot">•</span>
+              <span class="uni-tag">University Hospital • Semey</span>
+            </div>
+          </div>
+        </a>
+        <a class="uni-logo-card" href="https://tma.uz/en/" target="_blank" rel="noopener" title="Visit Tashkent Medical Academy official website">
+          <div class="uni-emblem" style="background: linear-gradient(135deg, #0f766e, #0d9488);">
+            <svg viewBox="0 0 36 36" width="20" height="20" aria-hidden="true" style="width:20px;height:20px;max-width:20px;max-height:20px"><path d="M18 3L6 7v9c0 8 5.1 15.5 12 17 6.9-1.5 12-9 12-17V7l-12-4zm0 4.2c1.8 0 3.2 1.4 3.2 3.2 0 1.2-.7 2.3-1.7 2.8v1.3c1.7.4 3 1.9 3 3.7 0 .5-.1 1-.3 1.5l1.6 1.6-1.4 1.4-1.5-1.5c-.7.6-1.6 1-2.6 1-1.1 0-2.1-.4-2.8-1.1l-1.5 1.5-1.4-1.4 1.6-1.6c-.2-.5-.3-1-.3-1.5 0-1.8 1.3-3.3 3-3.7v-1.3c-1-.5-1.7-1.6-1.7-2.8 0-1.8 1.4-3.2 3.2-3.2zm0 13c.8 0 1.5-.7 1.5-1.5s-.7-1.5-1.5-1.5-1.5.7-1.5 1.5.7 1.5 1.5 1.5z"/></svg>
+            <span class="uni-code">TMA</span>
+          </div>
+          <div class="uni-info">
+            <div class="uni-name-row">
+              <span class="uni-name">Tashkent Medical Academy</span>
+              <span class="uni-link-icon" aria-hidden="true">↗</span>
+            </div>
+            <div class="uni-meta">
+              <span class="uni-flag">🇺🇿 Uzbekistan</span>
+              <span class="uni-dot">•</span>
+              <span class="uni-tag">Medical Academy • Tashkent</span>
+            </div>
+          </div>
+        </a>
+        <a class="uni-logo-card" href="https://sammu.uz/en" target="_blank" rel="noopener" title="Visit Samarkand State Medical University official website">
+          <div class="uni-emblem" style="background: linear-gradient(135deg, #4338ca, #6366f1);">
+            <svg viewBox="0 0 36 36" width="20" height="20" aria-hidden="true" style="width:20px;height:20px;max-width:20px;max-height:20px"><path d="M18 3L6 7v9c0 8 5.1 15.5 12 17 6.9-1.5 12-9 12-17V7l-12-4zm0 4.2c1.8 0 3.2 1.4 3.2 3.2 0 1.2-.7 2.3-1.7 2.8v1.3c1.7.4 3 1.9 3 3.7 0 .5-.1 1-.3 1.5l1.6 1.6-1.4 1.4-1.5-1.5c-.7.6-1.6 1-2.6 1-1.1 0-2.1-.4-2.8-1.1l-1.5 1.5-1.4-1.4 1.6-1.6c-.2-.5-.3-1-.3-1.5 0-1.8 1.3-3.3 3-3.7v-1.3c-1-.5-1.7-1.6-1.7-2.8 0-1.8 1.4-3.2 3.2-3.2zm0 13c.8 0 1.5-.7 1.5-1.5s-.7-1.5-1.5-1.5-1.5.7-1.5 1.5.7 1.5 1.5 1.5z"/></svg>
+            <span class="uni-code">SAMMU</span>
+          </div>
+          <div class="uni-info">
+            <div class="uni-name-row">
+              <span class="uni-name">Samarkand State Medical University</span>
+              <span class="uni-link-icon" aria-hidden="true">↗</span>
+            </div>
+            <div class="uni-meta">
+              <span class="uni-flag">🇺🇿 Uzbekistan</span>
+              <span class="uni-dot">•</span>
+              <span class="uni-tag">Est. 1930 • Samarkand</span>
+            </div>
+          </div>
+        </a>
+        <a class="uni-logo-card" href="https://eu.edu.ge/en" target="_blank" rel="noopener" title="Visit European University Georgia official website">
+          <div class="uni-emblem" style="background: linear-gradient(135deg, #172554, #1d4ed8);">
+            <svg viewBox="0 0 36 36" width="20" height="20" aria-hidden="true" style="width:20px;height:20px;max-width:20px;max-height:20px"><path d="M18 3L6 7v9c0 8 5.1 15.5 12 17 6.9-1.5 12-9 12-17V7l-12-4zm0 4.2c1.8 0 3.2 1.4 3.2 3.2 0 1.2-.7 2.3-1.7 2.8v1.3c1.7.4 3 1.9 3 3.7 0 .5-.1 1-.3 1.5l1.6 1.6-1.4 1.4-1.5-1.5c-.7.6-1.6 1-2.6 1-1.1 0-2.1-.4-2.8-1.1l-1.5 1.5-1.4-1.4 1.6-1.6c-.2-.5-.3-1-.3-1.5 0-1.8 1.3-3.3 3-3.7v-1.3c-1-.5-1.7-1.6-1.7-2.8 0-1.8 1.4-3.2 3.2-3.2zm0 13c.8 0 1.5-.7 1.5-1.5s-.7-1.5-1.5-1.5-1.5.7-1.5 1.5.7 1.5 1.5 1.5z"/></svg>
+            <span class="uni-code">EU</span>
+          </div>
+          <div class="uni-info">
+            <div class="uni-name-row">
+              <span class="uni-name">European University Georgia</span>
+              <span class="uni-link-icon" aria-hidden="true">↗</span>
+            </div>
+            <div class="uni-meta">
+              <span class="uni-flag">🇬🇪 Georgia</span>
+              <span class="uni-dot">•</span>
+              <span class="uni-tag">Teaching Hospital • Tbilisi</span>
+            </div>
+          </div>
+        </a>
+        <a class="uni-logo-card" href="https://rsmu.ru/" target="_blank" rel="noopener" title="Visit Pirogov Medical University official website">
+          <div class="uni-emblem" style="background: linear-gradient(135deg, #701a75, #a21caf);">
+            <svg viewBox="0 0 36 36" width="20" height="20" aria-hidden="true" style="width:20px;height:20px;max-width:20px;max-height:20px"><path d="M18 3L6 7v9c0 8 5.1 15.5 12 17 6.9-1.5 12-9 12-17V7l-12-4zm0 4.2c1.8 0 3.2 1.4 3.2 3.2 0 1.2-.7 2.3-1.7 2.8v1.3c1.7.4 3 1.9 3 3.7 0 .5-.1 1-.3 1.5l1.6 1.6-1.4 1.4-1.5-1.5c-.7.6-1.6 1-2.6 1-1.1 0-2.1-.4-2.8-1.1l-1.5 1.5-1.4-1.4 1.6-1.6c-.2-.5-.3-1-.3-1.5 0-1.8 1.3-3.3 3-3.7v-1.3c-1-.5-1.7-1.6-1.7-2.8 0-1.8 1.4-3.2 3.2-3.2zm0 13c.8 0 1.5-.7 1.5-1.5s-.7-1.5-1.5-1.5-1.5.7-1.5 1.5.7 1.5 1.5 1.5z"/></svg>
+            <span class="uni-code">RNRMU</span>
+          </div>
+          <div class="uni-info">
+            <div class="uni-name-row">
+              <span class="uni-name">Pirogov Medical University</span>
+              <span class="uni-link-icon" aria-hidden="true">↗</span>
+            </div>
+            <div class="uni-meta">
+              <span class="uni-flag">🇷🇺 Russia</span>
+              <span class="uni-dot">•</span>
+              <span class="uni-tag">Clinical Center • Moscow</span>
+            </div>
+          </div>
+        </a>
+        <a class="uni-logo-card" href="https://www.kaznu.kz/en" target="_blank" rel="noopener" title="Visit Al-Farabi Kazakh National University official website">
+          <div class="uni-emblem" style="background: linear-gradient(135deg, #0284c7, #38bdf8);">
+            <svg viewBox="0 0 36 36" width="20" height="20" aria-hidden="true" style="width:20px;height:20px;max-width:20px;max-height:20px"><path d="M18 3L6 7v9c0 8 5.1 15.5 12 17 6.9-1.5 12-9 12-17V7l-12-4zm0 4.2c1.8 0 3.2 1.4 3.2 3.2 0 1.2-.7 2.3-1.7 2.8v1.3c1.7.4 3 1.9 3 3.7 0 .5-.1 1-.3 1.5l1.6 1.6-1.4 1.4-1.5-1.5c-.7.6-1.6 1-2.6 1-1.1 0-2.1-.4-2.8-1.1l-1.5 1.5-1.4-1.4 1.6-1.6c-.2-.5-.3-1-.3-1.5 0-1.8 1.3-3.3 3-3.7v-1.3c-1-.5-1.7-1.6-1.7-2.8 0-1.8 1.4-3.2 3.2-3.2zm0 13c.8 0 1.5-.7 1.5-1.5s-.7-1.5-1.5-1.5-1.5.7-1.5 1.5.7 1.5 1.5 1.5z"/></svg>
+            <span class="uni-code">KAZNU</span>
+          </div>
+          <div class="uni-info">
+            <div class="uni-name-row">
+              <span class="uni-name">Al-Farabi Kazakh National University</span>
+              <span class="uni-link-icon" aria-hidden="true">↗</span>
+            </div>
+            <div class="uni-meta">
+              <span class="uni-flag">🇰🇿 Kazakhstan</span>
+              <span class="uni-dot">•</span>
+              <span class="uni-tag">National University • Almaty</span>
+            </div>
+          </div>
+        </a>
+        <a class="uni-logo-card" href="https://perpetualdalta.edu.ph/" target="_blank" rel="noopener" title="Visit University of Perpetual Help DALTA official website">
+          <div class="uni-emblem" style="background: linear-gradient(135deg, #7f1d1d, #b91c1c);">
+            <svg viewBox="0 0 36 36" width="20" height="20" aria-hidden="true" style="width:20px;height:20px;max-width:20px;max-height:20px"><path d="M18 3L6 7v9c0 8 5.1 15.5 12 17 6.9-1.5 12-9 12-17V7l-12-4zm0 4.2c1.8 0 3.2 1.4 3.2 3.2 0 1.2-.7 2.3-1.7 2.8v1.3c1.7.4 3 1.9 3 3.7 0 .5-.1 1-.3 1.5l1.6 1.6-1.4 1.4-1.5-1.5c-.7.6-1.6 1-2.6 1-1.1 0-2.1-.4-2.8-1.1l-1.5 1.5-1.4-1.4 1.6-1.6c-.2-.5-.3-1-.3-1.5 0-1.8 1.3-3.3 3-3.7v-1.3c-1-.5-1.7-1.6-1.7-2.8 0-1.8 1.4-3.2 3.2-3.2zm0 13c.8 0 1.5-.7 1.5-1.5s-.7-1.5-1.5-1.5-1.5.7-1.5 1.5.7 1.5 1.5 1.5z"/></svg>
+            <span class="uni-code">UPHSD</span>
+          </div>
+          <div class="uni-info">
+            <div class="uni-name-row">
+              <span class="uni-name">University of Perpetual Help DALTA</span>
+              <span class="uni-link-icon" aria-hidden="true">↗</span>
+            </div>
+            <div class="uni-meta">
+              <span class="uni-flag">🇵🇭 Philippines</span>
+              <span class="uni-dot">•</span>
+              <span class="uni-tag">College of Medicine • Manila</span>
+            </div>
+          </div>
+        </a>
+        <a class="uni-logo-card" href="https://tsmu.edu/" target="_blank" rel="noopener" title="Visit Tbilisi State Medical University official website">
+          <div class="uni-emblem" style="background: linear-gradient(135deg, #0a1f3d, #1e3a8a);">
+            <svg viewBox="0 0 36 36" width="20" height="20" aria-hidden="true" style="width:20px;height:20px;max-width:20px;max-height:20px"><path d="M18 3L6 7v9c0 8 5.1 15.5 12 17 6.9-1.5 12-9 12-17V7l-12-4zm0 4.2c1.8 0 3.2 1.4 3.2 3.2 0 1.2-.7 2.3-1.7 2.8v1.3c1.7.4 3 1.9 3 3.7 0 .5-.1 1-.3 1.5l1.6 1.6-1.4 1.4-1.5-1.5c-.7.6-1.6 1-2.6 1-1.1 0-2.1-.4-2.8-1.1l-1.5 1.5-1.4-1.4 1.6-1.6c-.2-.5-.3-1-.3-1.5 0-1.8 1.3-3.3 3-3.7v-1.3c-1-.5-1.7-1.6-1.7-2.8 0-1.8 1.4-3.2 3.2-3.2zm0 13c.8 0 1.5-.7 1.5-1.5s-.7-1.5-1.5-1.5-1.5.7-1.5 1.5.7 1.5 1.5 1.5z"/></svg>
+            <span class="uni-code">TSMU</span>
+          </div>
+          <div class="uni-info">
+            <div class="uni-name-row">
+              <span class="uni-name">Tbilisi State Medical University</span>
+              <span class="uni-link-icon" aria-hidden="true">↗</span>
+            </div>
+            <div class="uni-meta">
+              <span class="uni-flag">🇬🇪 Georgia</span>
+              <span class="uni-dot">•</span>
+              <span class="uni-tag">State University • Tbilisi</span>
+            </div>
+          </div>
+        </a>
+        <a class="uni-logo-card" href="https://www.sechenov.ru/eng/" target="_blank" rel="noopener" title="Visit Sechenov University official website">
+          <div class="uni-emblem" style="background: linear-gradient(135deg, #881337, #be123c);">
+            <svg viewBox="0 0 36 36" width="20" height="20" aria-hidden="true" style="width:20px;height:20px;max-width:20px;max-height:20px"><path d="M18 3L6 7v9c0 8 5.1 15.5 12 17 6.9-1.5 12-9 12-17V7l-12-4zm0 4.2c1.8 0 3.2 1.4 3.2 3.2 0 1.2-.7 2.3-1.7 2.8v1.3c1.7.4 3 1.9 3 3.7 0 .5-.1 1-.3 1.5l1.6 1.6-1.4 1.4-1.5-1.5c-.7.6-1.6 1-2.6 1-1.1 0-2.1-.4-2.8-1.1l-1.5 1.5-1.4-1.4 1.6-1.6c-.2-.5-.3-1-.3-1.5 0-1.8 1.3-3.3 3-3.7v-1.3c-1-.5-1.7-1.6-1.7-2.8 0-1.8 1.4-3.2 3.2-3.2zm0 13c.8 0 1.5-.7 1.5-1.5s-.7-1.5-1.5-1.5-1.5.7-1.5 1.5.7 1.5 1.5 1.5z"/></svg>
+            <span class="uni-code">MSMU</span>
+          </div>
+          <div class="uni-info">
+            <div class="uni-name-row">
+              <span class="uni-name">Sechenov University</span>
+              <span class="uni-link-icon" aria-hidden="true">↗</span>
+            </div>
+            <div class="uni-meta">
+              <span class="uni-flag">🇷🇺 Russia</span>
+              <span class="uni-dot">•</span>
+              <span class="uni-tag">Est. 1758 • Moscow</span>
+            </div>
+          </div>
+        </a>
+        <a class="uni-logo-card" href="https://kaznmu.edu.kz/eng/" target="_blank" rel="noopener" title="Visit Kazakh National Medical University official website">
+          <div class="uni-emblem" style="background: linear-gradient(135deg, #0369a1, #0284c7);">
+            <svg viewBox="0 0 36 36" width="20" height="20" aria-hidden="true" style="width:20px;height:20px;max-width:20px;max-height:20px"><path d="M18 3L6 7v9c0 8 5.1 15.5 12 17 6.9-1.5 12-9 12-17V7l-12-4zm0 4.2c1.8 0 3.2 1.4 3.2 3.2 0 1.2-.7 2.3-1.7 2.8v1.3c1.7.4 3 1.9 3 3.7 0 .5-.1 1-.3 1.5l1.6 1.6-1.4 1.4-1.5-1.5c-.7.6-1.6 1-2.6 1-1.1 0-2.1-.4-2.8-1.1l-1.5 1.5-1.4-1.4 1.6-1.6c-.2-.5-.3-1-.3-1.5 0-1.8 1.3-3.3 3-3.7v-1.3c-1-.5-1.7-1.6-1.7-2.8 0-1.8 1.4-3.2 3.2-3.2zm0 13c.8 0 1.5-.7 1.5-1.5s-.7-1.5-1.5-1.5-1.5.7-1.5 1.5.7 1.5 1.5 1.5z"/></svg>
+            <span class="uni-code">KAZNMU</span>
+          </div>
+          <div class="uni-info">
+            <div class="uni-name-row">
+              <span class="uni-name">Kazakh National Medical University</span>
+              <span class="uni-link-icon" aria-hidden="true">↗</span>
+            </div>
+            <div class="uni-meta">
+              <span class="uni-flag">🇰🇿 Kazakhstan</span>
+              <span class="uni-dot">•</span>
+              <span class="uni-tag">State University • Almaty</span>
+            </div>
+          </div>
+        </a>
+        <a class="uni-logo-card" href="https://bsu.edu.ge/" target="_blank" rel="noopener" title="Visit Batumi Shota Rustaveli State University official website">
+          <div class="uni-emblem" style="background: linear-gradient(135deg, #1e40af, #3b82f6);">
+            <svg viewBox="0 0 36 36" width="20" height="20" aria-hidden="true" style="width:20px;height:20px;max-width:20px;max-height:20px"><path d="M18 3L6 7v9c0 8 5.1 15.5 12 17 6.9-1.5 12-9 12-17V7l-12-4zm0 4.2c1.8 0 3.2 1.4 3.2 3.2 0 1.2-.7 2.3-1.7 2.8v1.3c1.7.4 3 1.9 3 3.7 0 .5-.1 1-.3 1.5l1.6 1.6-1.4 1.4-1.5-1.5c-.7.6-1.6 1-2.6 1-1.1 0-2.1-.4-2.8-1.1l-1.5 1.5-1.4-1.4 1.6-1.6c-.2-.5-.3-1-.3-1.5 0-1.8 1.3-3.3 3-3.7v-1.3c-1-.5-1.7-1.6-1.7-2.8 0-1.8 1.4-3.2 3.2-3.2zm0 13c.8 0 1.5-.7 1.5-1.5s-.7-1.5-1.5-1.5-1.5.7-1.5 1.5.7 1.5 1.5 1.5z"/></svg>
+            <span class="uni-code">BSU</span>
+          </div>
+          <div class="uni-info">
+            <div class="uni-name-row">
+              <span class="uni-name">Batumi Shota Rustaveli State University</span>
+              <span class="uni-link-icon" aria-hidden="true">↗</span>
+            </div>
+            <div class="uni-meta">
+              <span class="uni-flag">🇬🇪 Georgia</span>
+              <span class="uni-dot">•</span>
+              <span class="uni-tag">State University • Batumi</span>
+            </div>
+          </div>
+        </a>
+        <a class="uni-logo-card" href="https://kpfu.ru/eng/" target="_blank" rel="noopener" title="Visit Kazan Federal University official website">
+          <div class="uni-emblem" style="background: linear-gradient(135deg, #065f46, #059669);">
+            <svg viewBox="0 0 36 36" width="20" height="20" aria-hidden="true" style="width:20px;height:20px;max-width:20px;max-height:20px"><path d="M18 3L6 7v9c0 8 5.1 15.5 12 17 6.9-1.5 12-9 12-17V7l-12-4zm0 4.2c1.8 0 3.2 1.4 3.2 3.2 0 1.2-.7 2.3-1.7 2.8v1.3c1.7.4 3 1.9 3 3.7 0 .5-.1 1-.3 1.5l1.6 1.6-1.4 1.4-1.5-1.5c-.7.6-1.6 1-2.6 1-1.1 0-2.1-.4-2.8-1.1l-1.5 1.5-1.4-1.4 1.6-1.6c-.2-.5-.3-1-.3-1.5 0-1.8 1.3-3.3 3-3.7v-1.3c-1-.5-1.7-1.6-1.7-2.8 0-1.8 1.4-3.2 3.2-3.2zm0 13c.8 0 1.5-.7 1.5-1.5s-.7-1.5-1.5-1.5-1.5.7-1.5 1.5.7 1.5 1.5 1.5z"/></svg>
+            <span class="uni-code">KFU</span>
+          </div>
+          <div class="uni-info">
+            <div class="uni-name-row">
+              <span class="uni-name">Kazan Federal University</span>
+              <span class="uni-link-icon" aria-hidden="true">↗</span>
+            </div>
+            <div class="uni-meta">
+              <span class="uni-flag">🇷🇺 Russia</span>
+              <span class="uni-dot">•</span>
+              <span class="uni-tag">Federal University • Kazan</span>
+            </div>
+          </div>
+        </a>
+        <a class="uni-logo-card" href="https://smu.edu.kz/en/" target="_blank" rel="noopener" title="Visit Semey State Medical University official website">
+          <div class="uni-emblem" style="background: linear-gradient(135deg, #0f172a, #334155);">
+            <svg viewBox="0 0 36 36" width="20" height="20" aria-hidden="true" style="width:20px;height:20px;max-width:20px;max-height:20px"><path d="M18 3L6 7v9c0 8 5.1 15.5 12 17 6.9-1.5 12-9 12-17V7l-12-4zm0 4.2c1.8 0 3.2 1.4 3.2 3.2 0 1.2-.7 2.3-1.7 2.8v1.3c1.7.4 3 1.9 3 3.7 0 .5-.1 1-.3 1.5l1.6 1.6-1.4 1.4-1.5-1.5c-.7.6-1.6 1-2.6 1-1.1 0-2.1-.4-2.8-1.1l-1.5 1.5-1.4-1.4 1.6-1.6c-.2-.5-.3-1-.3-1.5 0-1.8 1.3-3.3 3-3.7v-1.3c-1-.5-1.7-1.6-1.7-2.8 0-1.8 1.4-3.2 3.2-3.2zm0 13c.8 0 1.5-.7 1.5-1.5s-.7-1.5-1.5-1.5-1.5.7-1.5 1.5.7 1.5 1.5 1.5z"/></svg>
+            <span class="uni-code">SMU</span>
+          </div>
+          <div class="uni-info">
+            <div class="uni-name-row">
+              <span class="uni-name">Semey State Medical University</span>
+              <span class="uni-link-icon" aria-hidden="true">↗</span>
+            </div>
+            <div class="uni-meta">
+              <span class="uni-flag">🇰🇿 Kazakhstan</span>
+              <span class="uni-dot">•</span>
+              <span class="uni-tag">University Hospital • Semey</span>
+            </div>
+          </div>
+        </a>
+        <a class="uni-logo-card" href="https://tma.uz/en/" target="_blank" rel="noopener" title="Visit Tashkent Medical Academy official website">
+          <div class="uni-emblem" style="background: linear-gradient(135deg, #0f766e, #0d9488);">
+            <svg viewBox="0 0 36 36" width="20" height="20" aria-hidden="true" style="width:20px;height:20px;max-width:20px;max-height:20px"><path d="M18 3L6 7v9c0 8 5.1 15.5 12 17 6.9-1.5 12-9 12-17V7l-12-4zm0 4.2c1.8 0 3.2 1.4 3.2 3.2 0 1.2-.7 2.3-1.7 2.8v1.3c1.7.4 3 1.9 3 3.7 0 .5-.1 1-.3 1.5l1.6 1.6-1.4 1.4-1.5-1.5c-.7.6-1.6 1-2.6 1-1.1 0-2.1-.4-2.8-1.1l-1.5 1.5-1.4-1.4 1.6-1.6c-.2-.5-.3-1-.3-1.5 0-1.8 1.3-3.3 3-3.7v-1.3c-1-.5-1.7-1.6-1.7-2.8 0-1.8 1.4-3.2 3.2-3.2zm0 13c.8 0 1.5-.7 1.5-1.5s-.7-1.5-1.5-1.5-1.5.7-1.5 1.5.7 1.5 1.5 1.5z"/></svg>
+            <span class="uni-code">TMA</span>
+          </div>
+          <div class="uni-info">
+            <div class="uni-name-row">
+              <span class="uni-name">Tashkent Medical Academy</span>
+              <span class="uni-link-icon" aria-hidden="true">↗</span>
+            </div>
+            <div class="uni-meta">
+              <span class="uni-flag">🇺🇿 Uzbekistan</span>
+              <span class="uni-dot">•</span>
+              <span class="uni-tag">Medical Academy • Tashkent</span>
+            </div>
+          </div>
+        </a>
+        <a class="uni-logo-card" href="https://sammu.uz/en" target="_blank" rel="noopener" title="Visit Samarkand State Medical University official website">
+          <div class="uni-emblem" style="background: linear-gradient(135deg, #4338ca, #6366f1);">
+            <svg viewBox="0 0 36 36" width="20" height="20" aria-hidden="true" style="width:20px;height:20px;max-width:20px;max-height:20px"><path d="M18 3L6 7v9c0 8 5.1 15.5 12 17 6.9-1.5 12-9 12-17V7l-12-4zm0 4.2c1.8 0 3.2 1.4 3.2 3.2 0 1.2-.7 2.3-1.7 2.8v1.3c1.7.4 3 1.9 3 3.7 0 .5-.1 1-.3 1.5l1.6 1.6-1.4 1.4-1.5-1.5c-.7.6-1.6 1-2.6 1-1.1 0-2.1-.4-2.8-1.1l-1.5 1.5-1.4-1.4 1.6-1.6c-.2-.5-.3-1-.3-1.5 0-1.8 1.3-3.3 3-3.7v-1.3c-1-.5-1.7-1.6-1.7-2.8 0-1.8 1.4-3.2 3.2-3.2zm0 13c.8 0 1.5-.7 1.5-1.5s-.7-1.5-1.5-1.5-1.5.7-1.5 1.5.7 1.5 1.5 1.5z"/></svg>
+            <span class="uni-code">SAMMU</span>
+          </div>
+          <div class="uni-info">
+            <div class="uni-name-row">
+              <span class="uni-name">Samarkand State Medical University</span>
+              <span class="uni-link-icon" aria-hidden="true">↗</span>
+            </div>
+            <div class="uni-meta">
+              <span class="uni-flag">🇺🇿 Uzbekistan</span>
+              <span class="uni-dot">•</span>
+              <span class="uni-tag">Est. 1930 • Samarkand</span>
+            </div>
+          </div>
+        </a>
+        <a class="uni-logo-card" href="https://eu.edu.ge/en" target="_blank" rel="noopener" title="Visit European University Georgia official website">
+          <div class="uni-emblem" style="background: linear-gradient(135deg, #172554, #1d4ed8);">
+            <svg viewBox="0 0 36 36" width="20" height="20" aria-hidden="true" style="width:20px;height:20px;max-width:20px;max-height:20px"><path d="M18 3L6 7v9c0 8 5.1 15.5 12 17 6.9-1.5 12-9 12-17V7l-12-4zm0 4.2c1.8 0 3.2 1.4 3.2 3.2 0 1.2-.7 2.3-1.7 2.8v1.3c1.7.4 3 1.9 3 3.7 0 .5-.1 1-.3 1.5l1.6 1.6-1.4 1.4-1.5-1.5c-.7.6-1.6 1-2.6 1-1.1 0-2.1-.4-2.8-1.1l-1.5 1.5-1.4-1.4 1.6-1.6c-.2-.5-.3-1-.3-1.5 0-1.8 1.3-3.3 3-3.7v-1.3c-1-.5-1.7-1.6-1.7-2.8 0-1.8 1.4-3.2 3.2-3.2zm0 13c.8 0 1.5-.7 1.5-1.5s-.7-1.5-1.5-1.5-1.5.7-1.5 1.5.7 1.5 1.5 1.5z"/></svg>
+            <span class="uni-code">EU</span>
+          </div>
+          <div class="uni-info">
+            <div class="uni-name-row">
+              <span class="uni-name">European University Georgia</span>
+              <span class="uni-link-icon" aria-hidden="true">↗</span>
+            </div>
+            <div class="uni-meta">
+              <span class="uni-flag">🇬🇪 Georgia</span>
+              <span class="uni-dot">•</span>
+              <span class="uni-tag">Teaching Hospital • Tbilisi</span>
+            </div>
+          </div>
+        </a>
+        <a class="uni-logo-card" href="https://rsmu.ru/" target="_blank" rel="noopener" title="Visit Pirogov Medical University official website">
+          <div class="uni-emblem" style="background: linear-gradient(135deg, #701a75, #a21caf);">
+            <svg viewBox="0 0 36 36" width="20" height="20" aria-hidden="true" style="width:20px;height:20px;max-width:20px;max-height:20px"><path d="M18 3L6 7v9c0 8 5.1 15.5 12 17 6.9-1.5 12-9 12-17V7l-12-4zm0 4.2c1.8 0 3.2 1.4 3.2 3.2 0 1.2-.7 2.3-1.7 2.8v1.3c1.7.4 3 1.9 3 3.7 0 .5-.1 1-.3 1.5l1.6 1.6-1.4 1.4-1.5-1.5c-.7.6-1.6 1-2.6 1-1.1 0-2.1-.4-2.8-1.1l-1.5 1.5-1.4-1.4 1.6-1.6c-.2-.5-.3-1-.3-1.5 0-1.8 1.3-3.3 3-3.7v-1.3c-1-.5-1.7-1.6-1.7-2.8 0-1.8 1.4-3.2 3.2-3.2zm0 13c.8 0 1.5-.7 1.5-1.5s-.7-1.5-1.5-1.5-1.5.7-1.5 1.5.7 1.5 1.5 1.5z"/></svg>
+            <span class="uni-code">RNRMU</span>
+          </div>
+          <div class="uni-info">
+            <div class="uni-name-row">
+              <span class="uni-name">Pirogov Medical University</span>
+              <span class="uni-link-icon" aria-hidden="true">↗</span>
+            </div>
+            <div class="uni-meta">
+              <span class="uni-flag">🇷🇺 Russia</span>
+              <span class="uni-dot">•</span>
+              <span class="uni-tag">Clinical Center • Moscow</span>
+            </div>
+          </div>
+        </a>
+        <a class="uni-logo-card" href="https://www.kaznu.kz/en" target="_blank" rel="noopener" title="Visit Al-Farabi Kazakh National University official website">
+          <div class="uni-emblem" style="background: linear-gradient(135deg, #0284c7, #38bdf8);">
+            <svg viewBox="0 0 36 36" width="20" height="20" aria-hidden="true" style="width:20px;height:20px;max-width:20px;max-height:20px"><path d="M18 3L6 7v9c0 8 5.1 15.5 12 17 6.9-1.5 12-9 12-17V7l-12-4zm0 4.2c1.8 0 3.2 1.4 3.2 3.2 0 1.2-.7 2.3-1.7 2.8v1.3c1.7.4 3 1.9 3 3.7 0 .5-.1 1-.3 1.5l1.6 1.6-1.4 1.4-1.5-1.5c-.7.6-1.6 1-2.6 1-1.1 0-2.1-.4-2.8-1.1l-1.5 1.5-1.4-1.4 1.6-1.6c-.2-.5-.3-1-.3-1.5 0-1.8 1.3-3.3 3-3.7v-1.3c-1-.5-1.7-1.6-1.7-2.8 0-1.8 1.4-3.2 3.2-3.2zm0 13c.8 0 1.5-.7 1.5-1.5s-.7-1.5-1.5-1.5-1.5.7-1.5 1.5.7 1.5 1.5 1.5z"/></svg>
+            <span class="uni-code">KAZNU</span>
+          </div>
+          <div class="uni-info">
+            <div class="uni-name-row">
+              <span class="uni-name">Al-Farabi Kazakh National University</span>
+              <span class="uni-link-icon" aria-hidden="true">↗</span>
+            </div>
+            <div class="uni-meta">
+              <span class="uni-flag">🇰🇿 Kazakhstan</span>
+              <span class="uni-dot">•</span>
+              <span class="uni-tag">National University • Almaty</span>
+            </div>
+          </div>
+        </a>
+        <a class="uni-logo-card" href="https://perpetualdalta.edu.ph/" target="_blank" rel="noopener" title="Visit University of Perpetual Help DALTA official website">
+          <div class="uni-emblem" style="background: linear-gradient(135deg, #7f1d1d, #b91c1c);">
+            <svg viewBox="0 0 36 36" width="20" height="20" aria-hidden="true" style="width:20px;height:20px;max-width:20px;max-height:20px"><path d="M18 3L6 7v9c0 8 5.1 15.5 12 17 6.9-1.5 12-9 12-17V7l-12-4zm0 4.2c1.8 0 3.2 1.4 3.2 3.2 0 1.2-.7 2.3-1.7 2.8v1.3c1.7.4 3 1.9 3 3.7 0 .5-.1 1-.3 1.5l1.6 1.6-1.4 1.4-1.5-1.5c-.7.6-1.6 1-2.6 1-1.1 0-2.1-.4-2.8-1.1l-1.5 1.5-1.4-1.4 1.6-1.6c-.2-.5-.3-1-.3-1.5 0-1.8 1.3-3.3 3-3.7v-1.3c-1-.5-1.7-1.6-1.7-2.8 0-1.8 1.4-3.2 3.2-3.2zm0 13c.8 0 1.5-.7 1.5-1.5s-.7-1.5-1.5-1.5-1.5.7-1.5 1.5.7 1.5 1.5 1.5z"/></svg>
+            <span class="uni-code">UPHSD</span>
+          </div>
+          <div class="uni-info">
+            <div class="uni-name-row">
+              <span class="uni-name">University of Perpetual Help DALTA</span>
+              <span class="uni-link-icon" aria-hidden="true">↗</span>
+            </div>
+            <div class="uni-meta">
+              <span class="uni-flag">🇵🇭 Philippines</span>
+              <span class="uni-dot">•</span>
+              <span class="uni-tag">College of Medicine • Manila</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================== SECTION (MATCHING TEMP.JPG)
+       ========================================================================== -->
+  <section class="section-destinations-temp" id="destinations">
+    <div class="wrap">
+      <div class="section-header-flex">
+        <div>
+          <span class="section-pill">STUDY ABROAD</span>
+          <h2 class="section-title-temp">Popular Destinations</h2>
+          <p class="section-desc-temp">Explore top study destinations and find the perfect country for your academic medical journey.</p>
+        </div>
+        <a class="link-more-temp" href="#calculator">View All Countries →</a>
+      </div>
+
+      <div class="dest-temp-grid">
+        <!-- 1. Georgia -->
+        <a class="dest-card-box" href="mbbs-in-georgia.html">
+          <div class="dest-card-thumb">
+            <img src="assets/dest-georgia.jpg" alt="MBBS in Georgia campus" width="300" height="165" loading="lazy">
+          </div>
+          <div class="dest-card-content">
+            <div>
+              <h3 class="dest-country-title">🇬🇪 Georgia</h3>
+              <p class="dest-country-sub">European Education, 100% English Medium (NMC: verified per university and batch)</p>
+            </div>
+            <div class="dest-card-btn">→</div>
+          </div>
+        </a>
+
+        <!-- 2. Russia -->
+        <a class="dest-card-box" href="mbbs-in-russia.html">
+          <div class="dest-card-thumb">
+            <img src="assets/dest-russia.jpg" alt="MBBS in Russia medical academy" width="300" height="165" loading="lazy">
+          </div>
+          <div class="dest-card-content">
+            <div>
+              <h3 class="dest-country-title">🇷🇺 Russia</h3>
+              <p class="dest-country-sub">World-Class State Universities, High Clinical Exposure</p>
+            </div>
+            <div class="dest-card-btn">→</div>
+          </div>
+        </a>
+
+        <!-- 3. Kazakhstan -->
+        <a class="dest-card-box" href="mbbs-in-kazakhstan.html">
+          <div class="dest-card-thumb">
+            <img src="assets/dest-kazakhstan.jpg" alt="MBBS in Kazakhstan university" width="300" height="165" loading="lazy">
+          </div>
+          <div class="dest-card-content">
+            <div>
+              <h3 class="dest-country-title">🇰🇿 Kazakhstan</h3>
+              <p class="dest-country-sub">5-Year Course &amp; Affordable Fees</p>
+            </div>
+            <div class="dest-card-btn">→</div>
+          </div>
+        </a>
+
+        <!-- 4. Uzbekistan -->
+        <a class="dest-card-box" href="mbbs-in-uzbekistan.html">
+          <div class="dest-card-thumb">
+            <img src="assets/dest-uzbekistan.jpg" alt="MBBS in Uzbekistan medical university" width="300" height="165" loading="lazy">
+          </div>
+          <div class="dest-card-content">
+            <div>
+              <h3 class="dest-country-title">🇺🇿 Uzbekistan</h3>
+              <p class="dest-country-sub">Established State Universities, Direct Flights &amp; Low Living Costs</p>
+            </div>
+            <div class="dest-card-btn">→</div>
+          </div>
+        </a>
+
+        <!-- 5. Philippines -->
+        <a class="dest-card-box" href="mbbs-in-philippines.html">
+          <div class="dest-card-thumb">
+            <img src="assets/dest-philippines.jpg" alt="MBBS in Philippines college of medicine" width="300" height="165" loading="lazy">
+          </div>
+          <div class="dest-card-content">
+            <div>
+              <h3 class="dest-country-title">🇵🇭 Philippines</h3>
+              <p class="dest-country-sub">US-Pattern Curriculum, English-Speaking Environment &amp; Clinical Training</p>
+            </div>
+            <div class="dest-card-btn">→</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       3. WHY CHOOSE US (MATCHING TEMP.JPG LAYOUT)
+       ========================================================================== -->
+  <section class="section-why-temp" id="why-choose">
+    <div class="wrap">
+      <div class="why-temp-grid">
+        <!-- Left info -->
+        <div class="why-temp-left">
+          <span class="section-pill">WHY CHOOSE US</span>
+          <h2 class="section-title-temp">Why Choose <span class="text-blue">GR MEDICAL ABROAD?</span></h2>
+          <p class="section-desc-temp" style="margin-bottom: 24px;">We go beyond conventional consultancy — we become your physician-led study abroad partner, offering authentic clinical insights, case-by-case verification against current NMC rules, and practical guidance.</p>
+          <a class="btn btn-primary" href="#about">
+            <span>Learn More</span>
+            <span>→</span>
+          </a>
+        </div>
+
+        <!-- Center 2x3 Feature Matrix -->
+        <div class="why-features-matrix">
+          <div class="why-feature-item">
+            <div class="why-feature-icon">👨‍⚕️</div>
+            <h4>Expert Guidance</h4>
+            <p>From university selection to visa process, mentored directly by practising MD doctors.</p>
+          </div>
+
+          <div class="why-feature-item">
+            <div class="why-feature-icon">🏛️</div>
+            <h4>University Liaison</h4>
+            <p>Working relationships with established state and private medical universities. We help you obtain genuine offer letters and pay fees directly to the university.</p>
+          </div>
+
+          <div class="why-feature-item">
+            <div class="why-feature-icon">🛡️</div>
+            <h4>Visa Guidance</h4>
+            <p>Document checking, file preparation, and mock interview practice. Final visa decisions rest solely with the destination country's embassy or consulate.</p>
+          </div>
+
+          <div class="why-feature-item">
+            <div class="why-feature-icon">🩺</div>
+            <h4>Personalized Approach</h4>
+            <p>Every student's dream is unique. Custom shortlist tailored to your NEET score and budget.</p>
+          </div>
+
+          <div class="why-feature-item">
+            <div class="why-feature-icon">🤝</div>
+            <h4>Comprehensive Support</h4>
+            <p>Complete support with apostille, visa, flights, hostel booking, and on-ground settlement.</p>
+          </div>
+
+          <div class="why-feature-item">
+            <div class="why-feature-icon">💎</div>
+            <h4>Affordable &amp; Transparent</h4>
+            <p>No hidden fees, no donation charges. Direct tuition fee payments directly to university accounts.</p>
+          </div>
+        </div>
+
+        <!-- Right Visual with Doctor Portrait -->
+        <div class="why-temp-right">
+          <div class="why-mentor-card">
+            <img src="assets/mentor-doctor.jpg" alt="Counsellors and doctors at GR Medical Abroad" width="300" height="400" loading="lazy">
+          </div>
+          <div class="why-float-text">
+            <span>Your Future<br>Our Priority</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       4. OUR SERVICES (MATCHING TEMP.JPG END-TO-END SUPPORT)
+       ========================================================================== -->
+  <section class="section-services-temp" id="services">
+    <div class="wrap">
+      <div class="section-header-flex">
+        <div>
+          <span class="section-pill">OUR SERVICES</span>
+          <h2 class="section-title-temp">End-to-End Support for Your Medical Career Abroad</h2>
+          <p class="section-desc-temp">From university selection to visa assistance and pre-departure support, we provide complete physician-led guidance to make your overseas medical journey smooth and successful.</p>
+        </div>
+        <a class="btn btn-primary" href="#contact">Explore All Services →</a>
+      </div>
+
+      <div class="services-temp-grid">
+        <!-- 1 -->
+        <a class="service-temp-card" href="#contact">
+          <div>
+            <div class="service-ico-temp">🎓</div>
+            <h4>University Selection</h4>
+            <p>Find the right medical university tailored to your NEET score, clinical goals, and budget.</p>
+          </div>
+          <span class="service-corner-arr">→</span>
+        </a>
+
+        <!-- 2 -->
+        <a class="service-temp-card" href="#contact">
+          <div>
+            <div class="service-ico-temp">📋</div>
+            <h4>Application Assistance</h4>
+            <p>Step-by-step guidance with university documentation, apostille translation, and eligibility verification.</p>
+          </div>
+          <span class="service-corner-arr">→</span>
+        </a>
+
+        <!-- 3 -->
+        <a class="service-temp-card" href="#contact">
+          <div>
+            <div class="service-ico-temp">🛂</div>
+            <h4>Visa Guidance</h4>
+            <p>Complete visa filing assistance, embassy appointment scheduling, and thorough interview coaching.</p>
+          </div>
+          <span class="service-corner-arr">→</span>
+        </a>
+
+        <!-- 4 -->
+        <a class="service-temp-card" href="nmc-fmge-guide.html">
+          <div>
+            <div class="service-ico-temp">🩺</div>
+            <h4>FMGE / NExT Coaching</h4>
+            <p>Early licensing orientation and clinical subject mentoring by active doctors from Year 1.</p>
+          </div>
+          <span class="service-corner-arr">→</span>
+        </a>
+
+        <!-- 5 -->
+        <a class="service-temp-card" href="#contact">
+          <div>
+            <div class="service-ico-temp">💳</div>
+            <h4>Financial Guidance</h4>
+            <p>Complete transparency on 6-year total budgets, nationalized bank education loan documents, and forex.</p>
+          </div>
+          <span class="service-corner-arr">→</span>
+        </a>
+
+        <!-- 6 -->
+        <a class="service-temp-card" href="#contact">
+          <div>
+            <div class="service-ico-temp">✈️</div>
+            <h4>Pre-Departure Orientation</h4>
+            <p>Travel briefings, baggage checklists, climate preparation, and connection with senior Indian batches.</p>
+          </div>
+          <span class="service-corner-arr">→</span>
+        </a>
+
+        <!-- 7 -->
+        <a class="service-temp-card" href="#contact">
+          <div>
+            <div class="service-ico-temp">🏠</div>
+            <h4>Accommodation Support</h4>
+            <p>Safe &amp; comfortable hostel arrangements with certified hygienic Indian mess facilities on campus.</p>
+          </div>
+          <span class="service-corner-arr">→</span>
+        </a>
+
+        <!-- 8 -->
+        <a class="service-temp-card" href="#contact">
+          <div>
+            <div class="service-ico-temp">🛡️</div>
+            <h4>Post-Arrival Support</h4>
+            <p>Airport reception, campus registration, local SIM cards, medical checkup, and resident permits.</p>
+          </div>
+          <span class="service-corner-arr">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       5. HOW IT WORKS (MATCHING TEMP.JPG 4 SIMPLE STEPS)
+       ========================================================================== -->
+  <section class="section-how-temp" id="process">
+    <div class="wrap">
+      <div style="margin-bottom: 32px;">
+        <span class="section-pill">HOW IT WORKS</span>
+        <h2 class="section-title-temp">Your Journey in 4 Simple Steps</h2>
+        <p class="section-desc-temp">We make the overseas medical admission process easy, transparent, and completely stress-free.</p>
+      </div>
+
+      <div class="how-steps-flex">
+        <!-- Step 1 -->
+        <div class="how-step-box">
+          <div class="step-num-badge">1</div>
+          <div class="step-icon-temp">💬</div>
+          <h4>Book a Consultation</h4>
+          <p>Share your NEET score, academic background, and budget for a personalized 1-on-1 session.</p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="how-step-box">
+          <div class="step-num-badge">2</div>
+          <div class="step-icon-temp">🏛️</div>
+          <h4>Choose Your Destination</h4>
+          <p>Compare verified medical universities by hospital beds, FMGE track record, and fee structures.</p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="how-step-box">
+          <div class="step-num-badge">3</div>
+          <div class="step-icon-temp">📝</div>
+          <h4>Prepare &amp; Apply</h4>
+          <p>We handle university admission letters, ministry apostille, embassy visa stamping, and forex.</p>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="how-step-box">
+          <div class="step-num-badge">4</div>
+          <div class="step-icon-temp">✈️</div>
+          <h4>Fly &amp; Build Your Future</h4>
+          <p>Pre-departure kit, airport pickup, hostel settlement, and your white coat ceremony journey begins!</p>
+        </div>
+
+        <!-- Promo Banner Card -->
+        <div class="how-promo-card">
+          <div>
+            <div class="plane-ico">✈️</div>
+            <h4>Global Medical Real Opportunities</h4>
+            <p>Your dream medical career is just a step away.</p>
+          </div>
+          <a class="btn btn-white btn-sm" href="#contact">Get Started →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       6. INTERACTIVE BUDGET & ELIGIBILITY CALCULATOR
+       ========================================================================== -->
+  <section class="finder-section" id="calculator">
+    <div class="wrap">
+      <div class="finder-box">
+        <div class="finder-header">
+          <span class="section-pill">Interactive Matching Tool</span>
+          <h2 style="font-family: var(--font-display); font-size: 2rem; color: #0f172a; margin: 0 0 10px;">Find Your Ideal MBBS Country &amp; Estimated Budget</h2>
+          <p style="color: #475569; max-width: 700px; margin: 0 auto;">Filter destinations by your budget, NEET readiness, and campus preferences. We check each option against current NMC rules before you decide.</p>
+        </div>
+
+        <div class="filter-grid" style="margin-top: 24px;">
+          <div class="filter-group">
+            <label for="calcBudget">Total 6-Year Budget Range</label>
+            <select class="filter-select" id="calcBudget">
+              <option value="all">All Budgets (₹18L - ₹45L+)</option>
+              <option value="budget-low">Affordable (Under ₹25 Lakhs)</option>
+              <option value="budget-mid">Mid-Range (₹25 - ₹35 Lakhs)</option>
+              <option value="budget-high">European / Premium (₹35 - ₹50 Lakhs)</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="calcNeet">NEET Status</label>
+            <select class="filter-select" id="calcNeet">
+              <option value="all">All Statuses</option>
+              <option value="neet-qualified">Qualified (cut-off changes every year; check NTA)</option>
+              <option value="neet-high">High Score (350+ marks)</option>
+              <option value="neet-appearing">Appearing / Awaiting Results</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="calcPref">Top Priority</label>
+            <select class="filter-select" id="calcPref">
+              <option value="all">Any Focus</option>
+              <option value="pref-eu">European Standard / Lifestyle</option>
+              <option value="pref-clinical">Clinical Bed Strength &amp; Surgery</option>
+              <option value="pref-budget">Lowest Total Cost</option>
+              <option value="pref-english">100% English Environment</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Dynamic Results Grid -->
+        <div class="finder-results-grid" style="margin-top: 30px;">
+          <!-- Georgia Result -->
+          <div class="result-card" data-budget="budget-mid budget-high" data-neet="neet-qualified neet-high neet-appearing" data-pref="pref-eu pref-english">
+            <div class="result-card-header">
+              <div class="result-flag">🇬🇪</div>
+              <div>
+                <h4>Georgia (Tbilisi &amp; Batumi)</h4>
+                <span class="result-tag tag-green">European Standard • 100% English</span>
+              </div>
+            </div>
+            <div class="result-meta-grid">
+              <div class="meta-item"><span>Est. 6-Yr Total:</span> <b>₹32L - ₹45L</b></div>
+              <div class="meta-item"><span>Duration:</span> <b>6 Years (360 ECTS)</b></div>
+              <div class="meta-item"><span>NMC Status:</span> <b>Verified per university &amp; batch</b></div>
+              <div class="meta-item"><span>Indian Food:</span> <b>Available in hostels</b></div>
+            </div>
+            <p class="result-summary">Top pick for students wanting European education quality, safe cosmopolitan cities, and zero bilingual barriers in clinical postings.</p>
+            <div class="result-actions">
+              <a class="btn btn-sm btn-primary" href="mbbs-in-georgia.html">Explore Georgia Guide →</a>
+              <a class="btn btn-sm btn-outline-blue" href="#contact">Check Seat Availability</a>
+            </div>
+          </div>
+
+          <!-- Russia Result -->
+          <div class="result-card" data-budget="budget-low budget-mid" data-neet="neet-qualified neet-high neet-appearing" data-pref="pref-clinical pref-budget">
+            <div class="result-card-header">
+              <div class="result-flag">🇷🇺</div>
+              <div>
+                <h4>Russia (State Medical Universities)</h4>
+                <span class="result-tag tag-blue">Huge Clinical Bed Strength • High Subsidy</span>
+              </div>
+            </div>
+            <div class="result-meta-grid">
+              <div class="meta-item"><span>Est. 6-Yr Total:</span> <b>₹22L - ₹32L</b></div>
+              <div class="meta-item"><span>Duration:</span> <b>6 Years</b></div>
+              <div class="meta-item"><span>NMC Status:</span> <b>Verified per university &amp; batch</b></div>
+              <div class="meta-item"><span>Govt Subsidized:</span> <b>Yes (Direct state universities)</b></div>
+            </div>
+            <p class="result-summary">Centuries-old academic heritage, massive 1,000+ bed affiliated hospitals, and excellent hands-on patient interaction during clinical rotations.</p>
+            <div class="result-actions">
+              <a class="btn btn-sm btn-primary" href="mbbs-in-russia.html">Explore Russia Guide →</a>
+              <a class="btn btn-sm btn-outline-blue" href="#contact">Compare Fee Structure</a>
+            </div>
+          </div>
+
+          <!-- Kazakhstan Result -->
+          <div class="result-card" data-budget="budget-low" data-neet="neet-qualified neet-high neet-appearing" data-pref="pref-budget pref-english">
+            <div class="result-card-header">
+              <div class="result-flag">🇰🇿</div>
+              <div>
+                <h4>Kazakhstan (Almaty &amp; Astana)</h4>
+                <span class="result-tag tag-gold">5-Year Course • Most Affordable</span>
+              </div>
+            </div>
+            <div class="result-meta-grid">
+              <div class="meta-item"><span>Est. 5-Yr Total:</span> <b>₹18L - ₹24L</b></div>
+              <div class="meta-item"><span>Duration:</span> <b>5 Years + 1 Yr Internship</b></div>
+              <div class="meta-item"><span>NMC Status:</span> <b>Verified per university &amp; batch</b></div>
+              <div class="meta-item"><span>Travel Time:</span> <b>3.5 hrs from Delhi</b></div>
+            </div>
+            <p class="result-summary">Short 3-4 hour direct flights from Delhi, low living costs, and dedicated Indian mess facilities. Best return on investment for budget-conscious families.</p>
+            <div class="result-actions">
+              <a class="btn btn-sm btn-primary" href="mbbs-in-kazakhstan.html">Explore Kazakhstan Guide →</a>
+              <a class="btn btn-sm btn-outline-blue" href="#contact">Get Direct Admission Plan</a>
+            </div>
+          </div>
+        </div>
+
+        <p style="font-size: 0.82rem; color: #64748b; margin-top: 16px; text-align: center;">Indicative estimates as of October 2026. Always confirm in a written quote from the university.</p>
+
+        <div style="text-align: center; margin-top: 24px;">
+          <button class="btn btn-outline" id="calcResetBtn" type="button">Reset All Filters</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       7. DOCTOR PROFILE & CLINICAL AUTHORITY
+       ========================================================================== -->
+  <section class="site-section bg-subtle" id="about">
+    <div class="wrap">
+      <div class="section-header-flex">
+        <div>
+          <span class="section-pill">CLINICAL LEADERSHIP</span>
+          <h2 class="section-title-temp">Counselling Led by an Active Physician, <span class="text-blue">Not a Sales Broker.</span></h2>
+          <p class="section-desc-temp">Questions to ask any counsellor: Who is advising me? Who pays them? What is my total cost in writing? Is this programme acceptable under current NMC rules for my batch?</p>
+        </div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card doctor-spotlight">
+          <div class="spotlight-header">
+            <div>
+              <span class="badge-tag">Counsellors &amp; Medical Advisory Team</span>
+              <h3 style="font-size: 1.7rem; margin: 8px 0 4px; color: #0f172a;">Various Counsellors and Doctors</h3>
+              <p class="doctor-sub">Detailed Guidance Based on Your Choice of City</p>
+            </div>
+          </div>
+
+          <p>Various counsellors and Doctors shall counsel the students and explain things in detail based on your choice of the city. Every session covers:</p>
+          
+          <ul class="doctor-points">
+            <li><b>Real Clinical Perspective:</b> What cadaver dissection, patient ratio, and residency competition actually look like in each country.</li>
+            <li><b>NMC Rule Adherence:</b> Verification that your degree satisfies the November 2021 Gazette rules: minimum 54-month duration, 12-month internship in the same institution, and local practice license eligibility.</li>
+            <li><b>Zero Hidden Costs:</b> Written break-ups of tuition, hostel, food, medical insurance, visa renewal, and bi-annual ticket expenses.</li>
+            <li><b>Long-term Career Guidance:</b> USMLE Step 1/2 timelines, PLAB requirements for the UK, and NExT preparation strategies while abroad.</li>
+          </ul>
+
+          <div style="margin-top: 24px; display: flex; gap: 12px; flex-wrap: wrap;">
+            <a class="btn btn-primary" href="#contact">Book Free Consultation</a>
+            <a class="btn btn-whatsapp" href="https://wa.me/918076012126?text=Hello%20GR%20Medical%20Abroad%20Team%2C%20I%20would%20like%20to%20consult%20regarding%20MBBS%20abroad." target="_blank" rel="noopener">WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="about-card">
+          <h3 style="font-size: 1.35rem; margin-bottom: 14px; color: #0f172a;">Questions to Ask Any Medical Counsellor</h3>
+          <p style="color: #64748b; font-size: 0.92rem; margin-bottom: 16px;">Before you sign any agreement or pay any advance, demand clear, written answers to these essential questions:</p>
+          <ul class="counsellor-questions-list" style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 14px;">
+            <li style="padding: 12px 14px; background: #f8fafc; border-left: 3px solid #2563eb; border-radius: 6px;">
+              <b style="color: #0f172a; display: block; margin-bottom: 2px;">1. Who is advising me?</b>
+              <span style="font-size: 0.88rem; color: #475569;">Is the counsellor a qualified medical doctor who understands clinical curricula, or a sales telecaller working on admission quotas?</span>
+            </li>
+            <li style="padding: 12px 14px; background: #f8fafc; border-left: 3px solid #2563eb; border-radius: 6px;">
+              <b style="color: #0f172a; display: block; margin-bottom: 2px;">2. What is the total cost in writing?</b>
+              <span style="font-size: 0.88rem; color: #475569;">Will tuition fees be paid directly to the university's official bank account, and are all hostel, visa, and insurance costs itemized in writing?</span>
+            </li>
+            <li style="padding: 12px 14px; background: #f8fafc; border-left: 3px solid #2563eb; border-radius: 6px;">
+              <b style="color: #0f172a; display: block; margin-bottom: 2px;">3. Is this programme acceptable under current NMC rules?</b>
+              <span style="font-size: 0.88rem; color: #475569;">Does the university offer 54+ months of undergraduate medical theory and a 12-month clinical internship at the same institution with license to practise locally?</span>
+            </li>
+            <li style="padding: 12px 14px; background: #f8fafc; border-left: 3px solid #2563eb; border-radius: 6px;">
+              <b style="color: #0f172a; display: block; margin-bottom: 2px;">4. What happens if rules change?</b>
+              <span style="font-size: 0.88rem; color: #475569;">Does the advisory service provide transparent case evaluation without unverified promises or legal over-claims?</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       8. STUDENT STORIES / TESTIMONIALS (MATCHING TEMP.JPG)
+       ========================================================================== -->
+  <section class="section-stories-temp" id="stories">
+    <div class="wrap">
+      <div class="section-header-flex">
+        <div>
+          <span class="section-pill">STUDENT STORIES</span>
+          <h2 class="section-title-temp">Student Experiences</h2>
+          <p class="section-desc-temp">Authentic student stories and verified feedback from overseas medical universities.</p>
+        </div>
+      </div>
+
+      <div style="text-align: center; padding: 48px 24px; background: #ffffff; border-radius: 12px; border: 1px dashed #cbd5e1; max-width: 650px; margin: 30px auto 0;">
+        <p style="color: #475569; font-size: 1.05rem; margin: 0; font-weight: 500;">Student stories coming soon. We publish only with written consent.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 9 Blog: commented out until real articles are published -->
+  <!--
+  <section class="section-blog-temp" id="blog">
+    ...
+  </section>
+  -->
+
+  <!-- ==========================================================================
+       10. FAQ SECTION
+       ========================================================================== -->
+  <section class="site-section bg-subtle" id="faq">
+    <div class="wrap">
+      <div style="text-align: center; max-width: 700px; margin: 0 auto 36px;">
+        <span class="section-pill">ADMISSIONS FAQ</span>
+        <h2 class="section-title-temp">Frequently Asked Questions</h2>
+        <p class="section-desc-temp" style="margin: 0 auto;">Direct, medically accurate answers to common queries from parents and medical aspirants.</p>
+      </div>
+
+      <div class="faq-container">
+        <details class="faq-item" open>
+          <summary class="faq-question">
+            <span>Is qualifying NEET mandatory to study MBBS abroad?</span>
+            <span class="faq-chevron">▾</span>
+          </summary>
+          <div class="faq-answer">
+            <p><b>Yes, absolutely.</b> Under National Medical Commission (NMC) regulations, every Indian citizen seeking to register as a doctor in India after completing an undergraduate medical course abroad must have qualified NEET-UG as per the rules in force for their year of admission. Verify the applicable cut-off and validity with the official NTA / NMC notification for your academic session. Any agent claiming you can bypass NEET and still practice in India is misleading you.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-question">
+            <span>What are the key NMC Gazette requirements for overseas medical degrees?</span>
+            <span class="faq-chevron">▾</span>
+          </summary>
+          <div class="faq-answer">
+            <p>The NMC Foreign Medical Graduate Licentiate (FMGL) Regulations mandate:</p>
+            <ul>
+              <li>Course duration of at least 54 months (4.5 years) in English medium.</li>
+              <li>Compulsory 12-month clinical internship in the same institution abroad.</li>
+              <li>Registration or license to practice medicine granted by the host country's medical council.</li>
+              <li>Pass the screening test required by the NMC (FMGE or NExT, whichever is in force) and complete any internship required in India before registration.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-question">
+            <span>Do we pay fees to GR Medical Abroad or directly to the university?</span>
+            <span class="faq-chevron">▾</span>
+          </summary>
+          <div class="faq-answer">
+            <p><b>Always directly to the university's official bank account.</b> We do not collect tuition fees. We assist you in establishing verified SWIFT wire transfers or university portal payments so that every rupee is receipted directly by the medical institution. Your first consultation is free. Any counselling fee is shared in writing before you commit.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-question">
+            <span>Can parents visit the university campus before or during admission?</span>
+            <span class="faq-chevron">▾</span>
+          </summary>
+          <div class="faq-answer">
+            <p><b>Yes, and we actively encourage it.</b> We help parents arrange tourist visas and accommodation if they wish to accompany their child during the admission journey or inspect the hostel and campus facilities firsthand.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       11. CONTACT & BOOKING FORM SECTION
+       ========================================================================== -->
+  <section class="site-section bg-white" id="contact">
+    <div class="wrap">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <span class="section-pill">SCHEDULE CONSULTATION</span>
+          <h2 style="font-family: var(--font-display); font-size: 2.2rem; margin: 0 0 12px; color: #0f172a;">Book a 1-on-1 Counselling Session</h2>
+          <p style="color: #475569; margin-bottom: 24px;">Various counsellors and doctors shall counsel students and explain things in detail based on your choice of city.</p>
+
+          <div class="info-row">
+            <div class="info-ico">📞</div>
+            <div>
+              <b>Phone &amp; Direct Call:</b>
+              <p><a href="tel:+918076012126">+91 80760 12126</a> / <a href="tel:+919710012126">+91 97100 12126</a></p>
+            </div>
+          </div>
+
+          <div class="info-row">
+            <div class="info-ico">💬</div>
+            <div>
+              <b>WhatsApp Support:</b>
+              <p><a href="https://wa.me/918076012126?text=Hello%20GR%20Medical%20Abroad%20Team%2C%20I%20would%20like%20to%20schedule%20a%20consultation." target="_blank" rel="noopener">+91 80760 12126 (Fastest Response)</a></p>
+            </div>
+          </div>
+
+          <div class="info-row">
+            <div class="info-ico">✉️</div>
+            <div>
+              <b>Email Address:</b>
+              <p><a href="mailto:grmedicalabroad@gmail.com">grmedicalabroad@gmail.com</a></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-card">
+          <h3 style="font-size: 1.4rem; margin: 0 0 8px; color: #0f172a;">Direct WhatsApp Inquiry Form</h3>
+          <p style="font-size: 0.85rem; color: #64748b; margin-bottom: 20px;">Fill out this form and connect directly with our counselling team on WhatsApp.</p>
+
+          <form id="leadForm">
+            <div class="form-group">
+              <label for="studentName">Student Full Name *</label>
+              <input class="form-control" type="text" id="studentName" placeholder="e.g. Rahul Sharma" required>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="studentPhone">WhatsApp Phone *</label>
+                <input class="form-control" type="tel" id="studentPhone" placeholder="+91 98765 43210" required>
+              </div>
+              <div class="form-group">
+                <label for="studentCity">Current City / State *</label>
+                <input class="form-control" type="text" id="studentCity" placeholder="e.g. Delhi / Lucknow" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="neetScore">NEET UG Score / Status</label>
+                <input class="form-control" type="text" id="neetScore" placeholder="e.g. 340 Marks or Appearing">
+              </div>
+              <div class="form-group">
+                <label for="countryInterest">Preferred Country</label>
+                <select class="form-control" id="countryInterest">
+                  <option value="Not decided / Need Doctor Advice">Need Doctor Advice</option>
+                  <option value="Georgia">Georgia (European Standard)</option>
+                  <option value="Russia">Russia (Top State Universities)</option>
+                  <option value="Kazakhstan">Kazakhstan (5-Yr Affordable)</option>
+                  <option value="Uzbekistan">Uzbekistan</option>
+                  <option value="Philippines">Philippines</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="studentNotes">Your Specific Questions or Budget Constraints</label>
+              <textarea class="form-control" id="studentNotes" rows="3" placeholder="Tell us your budget, preferred city, intake, or questions for our team..."></textarea>
+            </div>
+
+            <button class="btn btn-primary btn-block btn-lg" type="submit" style="margin-top: 10px;">
+              <span>💬 Send Message on WhatsApp</span>
+            </button>
+            <p style="font-size: 0.75rem; color: #94a3b8; text-align: center; margin-top: 10px;">🔒 No spam. We never share student details with 3rd-party telecallers.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       12. PRE-FOOTER ROYAL BLUE CTA BANNER (MATCHING TEMP.JPG)
+       ========================================================================== -->
+  <section class="section-banner-temp">
+    <div class="wrap">
+      <div class="banner-temp-card">
+        <div class="banner-content-left">
+          <div class="banner-paper-ico">✈️</div>
+          <div class="banner-text-block">
+            <h3>Ready to Build Your Medical Future?</h3>
+            <p>Get expert advice, physician-led guidance, and verified options today.</p>
+          </div>
+        </div>
+        <a class="btn btn-white btn-lg" href="#contact">
+          <span>Book a Free Consultation</span>
+          <span>→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       13. MODERN 5-COLUMN FOOTER (MATCHING TEMP.JPG)
+       ========================================================================== -->
+  <footer class="footer-temp-modern">
+    <div class="wrap">
+      <div class="footer-temp-5col">
+        <!-- Col 1: Brand & Social -->
+        <div>
+          <div class="footer-brand-wrap">
+            <img src="logo.png" alt="GR Medical Abroad" width="40" height="40">
+            <b>GR MEDICAL ABROAD</b>
+          </div>
+          <p class="footer-about-text">Helping students achieve their medical dreams through physician-led guidance, verified NMC compliance, and global opportunities.</p>
+          <div class="footer-social-wrapper">
+            <span class="footer-social-label">Connect With Us</span>
+            <div class="footer-social-links">
+              <!-- WhatsApp -->
+              <a class="footer-social-link whatsapp" href="https://wa.me/918076012126" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" title="WhatsApp">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.301-.15-1.78-.878-2.056-.979-.276-.1-.477-.15-.678.15-.201.3-.778.979-.954 1.18-.176.2-.352.226-.653.076-.301-.15-1.272-.469-2.424-1.496-.895-.799-1.5-1.787-1.676-2.088-.176-.3-.019-.463.132-.613.136-.135.301-.351.452-.527.151-.176.201-.301.301-.502.101-.2.05-.376-.025-.527-.075-.15-.678-1.633-.929-2.236-.245-.588-.493-.508-.678-.518l-.578-.01c-.201 0-.527.076-.803.376s-1.054 1.03-1.054 2.512 1.079 2.914 1.23 3.115c.151.201 2.124 3.243 5.145 4.548.719.311 1.28.496 1.718.636.722.23 1.379.197 1.898.12.578-.087 1.78-.727 2.031-1.43.251-.703.251-1.305.176-1.43-.076-.125-.276-.201-.577-.351zM12.05 2C6.52 2 2.028 6.49 2.028 12.015c0 1.893.527 3.666 1.442 5.187L2 22.5l5.474-1.434c1.464.8 3.13 1.258 4.576 1.258 5.53 0 10.022-4.49 10.022-10.009C22.072 6.49 17.58 2 12.05 2zm0 18.232c-1.327 0-2.628-.35-3.766-1.012l-.27-.16-2.8 1.106 1.035-2.732-.176-.28A8.204 8.204 0 0 1 3.86 12.015c0-4.52 3.676-8.194 8.19-8.194 4.514 0 8.19 3.674 8.19 8.194 0 4.52-3.676 8.217-8.19 8.217z"/></svg>
+              </a>
+              <!-- Instagram -->
+              <a class="footer-social-link instagram" href="https://www.instagram.com/grmedicalabroad" target="_blank" rel="noopener" aria-label="Follow on Instagram" title="Instagram">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              </a>
+              <!-- LinkedIn -->
+              <a class="footer-social-link linkedin" href="https://www.linkedin.com/in/grmedicalabroad/" target="_blank" rel="noopener" aria-label="Follow on LinkedIn" title="LinkedIn">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452z"/></svg>
+              </a>
+              <!-- Facebook -->
+              <a class="footer-social-link facebook" href="https://www.facebook.com/grmedicalabroad" target="_blank" rel="noopener" aria-label="Follow on Facebook" title="Facebook">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.397 20.997v-8.196h2.765l.411-3.209h-3.176V7.548c0-.926.258-1.56 1.587-1.56h1.684V3.127A22.336 22.336 0 0 0 14.201 3c-2.444 0-4.122 1.492-4.122 4.231v2.355H7.332v3.209h2.753v8.202h3.312z"/></svg>
+              </a>
+              <!-- YouTube -->
+              <a class="footer-social-link youtube" href="https://www.youtube.com/@grmedicalabroad" target="_blank" rel="noopener" aria-label="Watch on YouTube" title="YouTube">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+              </a>
+              <!-- Reddit -->
+              <a class="footer-social-link reddit" href="https://www.reddit.com/user/grmedicalabroad/" target="_blank" rel="noopener" aria-label="Follow on Reddit" title="Reddit">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0zm5.01 4.744c.688 0 1.25.561 1.25 1.249a1.25 1.25 0 0 1-2.498.056l-2.597-.547-.8 3.747c1.824.07 3.48.632 4.674 1.488.308-.309.73-.491 1.207-.491.968 0 1.754.786 1.754 1.754 0 .716-.435 1.333-1.01 1.614a3.111 3.111 0 0 1 .042.52c0 2.694-3.13 4.87-7.004 4.87-3.874 0-7.004-2.176-7.004-4.87 0-.183.015-.366.043-.534A1.748 1.748 0 0 1 4.028 12c0-.968.786-1.754 1.754-1.754.463 0 .898.196 1.207.49 1.207-.883 2.878-1.43 4.744-1.487l.885-4.182a.342.342 0 0 1 .14-.197.35.35 0 0 1 .238-.042l2.906.617a1.214 1.214 0 0 1 1.108-.703zM9.25 12C8.561 12 8 12.562 8 13.25c0 .687.561 1.248 1.25 1.248.687 0 1.248-.561 1.248-1.249 0-.688-.561-1.249-1.249-1.249zm5.5 0c-.687 0-1.248.561-1.248 1.25 0 .687.561 1.248 1.249 1.248.688 0 1.249-.561 1.249-1.249 0-.687-.562-1.249-1.25-1.249zm-5.466 3.99a.327.327 0 0 0-.231.094.33.33 0 0 0 0 .463c.842.842 2.484.913 2.961.913.477 0 2.105-.056 2.961-.913a.361.361 0 0 0 .029-.463.33.33 0 0 0-.464 0c-.547.533-1.684.73-2.512.73-.828 0-1.979-.197-2.512-.73a.326.326 0 0 0-.232-.095z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Col 2: Quick Links -->
+        <div class="footer-temp-col">
+          <h4>Quick Links</h4>
+          <a href="index.html">Home</a>
+          <a href="index.html#about">About Us</a>
+          <a href="#destinations">Study Abroad</a>
+          <a href="transfer-cases.html">MBBS Transfer Cases</a>
+          <a href="#services">Services</a>
+          <a href="nmc-fmge-guide.html">NMC Guide</a>
+          <a href="contact.html">Contact</a>
+        </div>
+
+        <!-- Col 3: Top Destinations -->
+        <div class="footer-temp-col">
+          <h4>Top Destinations</h4>
+          <a href="mbbs-in-georgia.html">Georgia</a>
+          <a href="mbbs-in-russia.html">Russia</a>
+          <a href="mbbs-in-kazakhstan.html">Kazakhstan</a>
+          <a href="mbbs-in-uzbekistan.html">Uzbekistan</a>
+          <a href="mbbs-in-philippines.html">Philippines</a>
+          <a href="universities-partners.html">All Partner Colleges →</a>
+        </div>
+
+        <!-- Col 4: Contact Us -->
+        <div class="footer-temp-col">
+          <h4>Contact Us</h4>
+          <a href="tel:+918076012126">📞 +91 80760 12126</a>
+          <a href="tel:+919710012126">📞 +91 97100 12126</a>
+          <a href="mailto:grmedicalabroad@gmail.com">✉️ grmedicalabroad@gmail.com</a>
+        </div>
+
+        <!-- Col 5: Newsletter -->
+        <div class="footer-temp-col">
+          <h4>Subscribe to Our Newsletter</h4>
+          <p class="footer-newsletter-text">Get the latest NMC updates, university admission notifications, and scholarship alerts.</p>
+          <form class="newsletter-input-box" onsubmit="event.preventDefault(); alert('Thank you for subscribing to GR Medical Abroad updates!'); this.reset();">
+            <input type="email" placeholder="Your email address" required aria-label="Newsletter email">
+            <button class="newsletter-submit-btn" type="submit" aria-label="Subscribe">
+              <span>→</span>
+            </button>
+          </form>
+          <p style="font-size: 0.75rem; color: #94a3b8; margin-top: 8px; line-height: 1.4;">By subscribing you agree to receive updates. Unsubscribe any time. See our <a href="privacy.html" style="color: #cbd5e1; text-decoration: underline;">Privacy Policy</a>.</p>
+        </div>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom-flex">
+        <span>© 2026 GR MEDICAL ABROAD. All rights reserved.</span>
+        <div class="footer-bottom-links">
+          <a href="privacy.html">Privacy Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Action -->
+  <div class="floating-actions">
+    <a class="float-whatsapp" href="https://wa.me/918076012126" target="_blank" rel="noopener" aria-label="WhatsApp">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.301-.15-1.78-.878-2.056-.979-.276-.1-.477-.15-.678.15-.201.3-.778.979-.954 1.18-.176.2-.352.226-.653.076-.301-.15-1.272-.469-2.424-1.496-.895-.799-1.5-1.787-1.676-2.088-.176-.3-.019-.463.132-.613.136-.135.301-.351.452-.527.151-.176.201-.301.301-.502.101-.2.05-.376-.025-.527-.075-.15-.678-1.633-.929-2.236-.245-.588-.493-.508-.678-.518l-.578-.01c-.201 0-.527.076-.803.376s-1.054 1.03-1.054 2.512 1.079 2.914 1.23 3.115c.151.201 2.124 3.243 5.145 4.548.719.311 1.28.496 1.718.636.722.23 1.379.197 1.898.12.578-.087 1.78-.727 2.031-1.43.251-.703.251-1.305.176-1.43-.076-.125-.276-.201-.577-.351zM12.05 2C6.52 2 2.028 6.49 2.028 12.015c0 1.893.527 3.666 1.442 5.187L2 22.5l5.474-1.434c1.464.8 3.13 1.258 4.576 1.258 5.53 0 10.022-4.49 10.022-10.009C22.072 6.49 17.58 2 12.05 2zm0 18.232c-1.327 0-2.628-.35-3.766-1.012l-.27-.16-2.8 1.106 1.035-2.732-.176-.28A8.204 8.204 0 0 1 3.86 12.015c0-4.52 3.676-8.194 8.19-8.194 4.514 0 8.19 3.674 8.19 8.194 0 4.52-3.676 8.217-8.19 8.217z"/></svg>
+      <span>WhatsApp</span>
+    </a>
+  </div>
+</body>
+</html>

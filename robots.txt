@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://grmedicalabroad.com/sitemap.xml
